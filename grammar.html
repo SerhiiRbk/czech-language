@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Грамматика — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Грамматические таблицы</h1>
+    <p>Таблицы склонений существительных и прилагательных, спряжения глаголов, возвратные частицы se/si.</p>
+
+    <div class="tabs" id="gender-tabs">
+      <button class="active" data-gender="masculine">Мужской род</button>
+      <button data-gender="feminine">Женский род</button>
+      <button data-gender="neuter">Средний род</button>
+      <button data-gender="adjective">Прилагательные</button>
+      <button data-gender="verbs">Глаголы</button>
+      <button data-gender="note_question_words">Вопросы</button>
+      <button data-gender="note_place_time_indicators">Место и время</button>
+      <button data-gender="note_ordinal_numbers">Числительные</button>
+      <button data-gender="note_prepositions">Предлоги</button>
+      <button data-gender="note_conjunctions">Союзы</button>
+      <button data-gender="note_comparison">Сравнение</button>
+      <button data-gender="note_pronouns">Местоимения</button>
+      <button data-gender="note_cardinal_numbers">Числа</button>
+      <button data-gender="note_time_dates">Время</button>
+      <button data-gender="note_weather">Погода</button>
+    </div>
+
+    <div id="grammar-tables"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="data/grammar-data.js"></script>
+  <script src="data/grammar-examples-data.js"></script>
+  <script src="js/grammar.js"></script>
+  <script>
+    (function () {
+      renderNav('grammar.html');
+      renderDeclensionTables('grammar-tables', 'masculine');
+
+      var tabs = document.querySelectorAll('#gender-tabs button');
+      for (var i = 0; i < tabs.length; i++) {
+        tabs[i].addEventListener('click', function () {
+          for (var j = 0; j < tabs.length; j++) {
+            tabs[j].classList.remove('active');
+          }
+          this.classList.add('active');
+          var gender = this.getAttribute('data-gender');
+          if (gender === 'verbs') {
+            renderVerbTables('grammar-tables');
+          } else if (gender.indexOf('note_') === 0) {
+            renderGrammarNotes('grammar-tables', gender.substring(5));
+          } else {
+            renderDeclensionTables('grammar-tables', gender);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

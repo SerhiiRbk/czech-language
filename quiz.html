@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тесты — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Тесты</h1>
+    <p>Выберите тест и проверьте свои знания. После ответа вы увидите правильный вариант и пояснение.</p>
+
+    <div class="tabs" id="quiz-tabs"></div>
+
+    <div id="quiz-container"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="data/quizzes-data.js"></script>
+  <script src="js/quiz.js"></script>
+  <script>
+    (function () {
+      renderNav('quiz.html');
+
+      var data = window.QUIZZES_DATA;
+      var quizzes = data && data.quizzes ? data.quizzes : [];
+
+      var params = new URLSearchParams(window.location.search);
+      var initialQuizId = params.get('quiz');
+      var currentIndex = 0;
+      for (var i = 0; i < quizzes.length; i++) {
+        if (quizzes[i].id === initialQuizId) {
+          currentIndex = i;
+          break;
+        }
+      }
+
+      var tabsContainer = document.getElementById('quiz-tabs');
+      if (tabsContainer && quizzes.length > 0) {
+        var tabsHtml = '';
+        for (var j = 0; j < quizzes.length; j++) {
+          var activeClass = j === currentIndex ? ' class="active"' : '';
+          tabsHtml += '<button' + activeClass + ' data-quiz-index="' + j + '">' + quizzes[j].title + '</button>';
+        }
+        tabsContainer.innerHTML = tabsHtml;
+
+        var tabBtns = tabsContainer.querySelectorAll('button');
+        for (var k = 0; k < tabBtns.length; k++) {
+          tabBtns[k].addEventListener('click', function () {
+            for (var m = 0; m < tabBtns.length; m++) {
+              tabBtns[m].classList.remove('active');
+            }
+            this.classList.add('active');
+            currentIndex = parseInt(this.getAttribute('data-quiz-index'), 10);
+            initQuiz('quiz-container', quizzes[currentIndex].id);
+          });
+        }
+      }
+
+      if (quizzes.length > 0) {
+        initQuiz('quiz-container', quizzes[currentIndex].id);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подготовка к экзамену A2 — Чешский язык</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Подготовка к экзамену по чешскому языку (A2)</h1>
+    <p>Интерактивный сайт для подготовки русскоязычного пользователя к экзамену уровня A2.</p>
+
+    <section id="progress-overview">
+      <h2>Ваш прогресс</h2>
+      <div class="progress-blocks">
+        <div id="progress-cards" class="progress-block">
+          <h3>Флэш-карточки</h3>
+          <p>Выучено: <span id="cards-learned">0</span> / <span id="cards-total">0</span></p>
+          <div class="progress-bar"><div id="cards-bar" class="progress-bar-fill" style="width:0%"></div></div>
+        </div>
+        <div id="progress-quizzes" class="progress-block">
+          <h3>Тесты</h3>
+          <p>Пройдено: <span id="quizzes-passed">0</span> / <span id="quizzes-total">0</span></p>
+          <div class="progress-bar"><div id="quizzes-bar" class="progress-bar-fill" style="width:0%"></div></div>
+        </div>
+      </div>
+      <button id="reset-progress" class="btn" style="margin-top:var(--spacing-md)">🔄 Сбросить прогресс</button>
+    </section>
+
+    <section id="sections-overview">
+      <h2>Разделы</h2>
+      <div class="sections-grid">
+        <a href="program.html" class="section-card">
+          <h3>📚 Учебная программа</h3>
+          <p>Структурированный план занятий от A1 до A2</p>
+        </a>
+        <a href="grammar.html" class="section-card">
+          <h3>📖 Грамматика</h3>
+          <p>Таблицы склонений существительных и прилагательных</p>
+        </a>
+        <a href="vocabulary.html" class="section-card">
+          <h3>📝 Словарь</h3>
+          <p>Слова и выражения по темам экзамена</p>
+        </a>
+        <a href="dialogues.html" class="section-card">
+          <h3>💬 Диалоги</h3>
+          <p>Реалистичные диалоги с переводом</p>
+        </a>
+        <a href="phrases.html" class="section-card">
+          <h3>🗣️ Фразы</h3>
+          <p>Устоявшиеся выражения и словосочетания</p>
+        </a>
+        <a href="flashcards.html" class="section-card">
+          <h3>🃏 Флэш-карточки</h3>
+          <p>Интерактивные карточки для запоминания</p>
+        </a>
+        <a href="quiz.html" class="section-card">
+          <h3>✅ Тесты</h3>
+          <p>Проверка знаний с выбором ответа</p>
+        </a>
+        <a href="exercises.html" class="section-card">
+          <h3>✏️ Упражнения</h3>
+          <p>Подстановка правильных форм</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="data/vocabulary-data.js"></script>
+  <script src="data/quizzes-data.js"></script>
+  <script>
+    (function () {
+      renderNav('index.html');
+
+      // Calculate totals from data
+      var totalCards = 0;
+      if (window.VOCABULARY_DATA && window.VOCABULARY_DATA.topics) {
+        var topics = Object.keys(window.VOCABULARY_DATA.topics);
+        for (var i = 0; i < topics.length; i++) {
+          totalCards += window.VOCABULARY_DATA.topics[topics[i]].words.length;
+        }
+      }
+
+      var totalQuizzes = 0;
+      if (window.QUIZZES_DATA && window.QUIZZES_DATA.quizzes) {
+        totalQuizzes = window.QUIZZES_DATA.quizzes.length;
+      }
+
+      // Update progress display
+      var summary = window.Progress ? window.Progress.getSummary() : { cards: { learned: 0 }, quizzes: { passed: 0 } };
+
+      document.getElementById('cards-learned').textContent = summary.cards.learned;
+      document.getElementById('cards-total').textContent = totalCards;
+      document.getElementById('quizzes-passed').textContent = summary.quizzes.passed;
+      document.getElementById('quizzes-total').textContent = totalQuizzes;
+
+      // Progress bars
+      var cardsPct = totalCards > 0 ? Math.round((summary.cards.learned / totalCards) * 100) : 0;
+      var quizzesPct = totalQuizzes > 0 ? Math.round((summary.quizzes.passed / totalQuizzes) * 100) : 0;
+      document.getElementById('cards-bar').style.width = cardsPct + '%';
+      document.getElementById('quizzes-bar').style.width = quizzesPct + '%';
+
+      // Reset button
+      document.getElementById('reset-progress').addEventListener('click', function () {
+        if (confirm('Вы уверены, что хотите сбросить весь прогресс?')) {
+          window.Progress.reset();
+          location.reload();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

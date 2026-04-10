@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Словарь — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Словарь по темам экзамена</h1>
+    <p>Слова и выражения, организованные по темам экзамена A2.</p>
+
+    <div class="tabs" id="topic-tabs"></div>
+
+    <div class="filter-buttons" id="pos-filters">
+      <button class="active" data-pos="all">Все</button>
+      <button data-pos="noun">Существительные</button>
+      <button data-pos="verb">Глаголы</button>
+      <button data-pos="adjective">Прилагательные</button>
+      <button data-pos="adverb">Наречия</button>
+      <button data-pos="phrase">Фразы</button>
+    </div>
+
+    <div id="vocabulary-list"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="data/vocabulary-data.js"></script>
+  <script src="js/vocabulary.js"></script>
+  <script>
+    (function () {
+      renderNav('vocabulary.html');
+
+      var data = window.VOCABULARY_DATA;
+      var topicKeys = data && data.topics ? Object.keys(data.topics) : [];
+
+      // Read ?topic= from URL
+      var params = new URLSearchParams(window.location.search);
+      var initialTopic = params.get('topic');
+      if (!initialTopic || topicKeys.indexOf(initialTopic) === -1) {
+        initialTopic = topicKeys[0] || 'introduction';
+      }
+
+      var currentTopic = initialTopic;
+      var currentPos = 'all';
+
+      // Render topic tabs
+      var tabsContainer = document.getElementById('topic-tabs');
+      if (tabsContainer && data && data.topics) {
+        var tabsHtml = '';
+        for (var i = 0; i < topicKeys.length; i++) {
+          var key = topicKeys[i];
+          var title = data.topics[key].title;
+          var activeClass = key === currentTopic ? ' class="active"' : '';
+          tabsHtml += '<button' + activeClass + ' data-topic="' + key + '">' + title + '</button>';
+        }
+        tabsContainer.innerHTML = tabsHtml;
+
+        var topicBtns = tabsContainer.querySelectorAll('button');
+        for (var j = 0; j < topicBtns.length; j++) {
+          topicBtns[j].addEventListener('click', function () {
+            for (var k = 0; k < topicBtns.length; k++) {
+              topicBtns[k].classList.remove('active');
+            }
+            this.classList.add('active');
+            currentTopic = this.getAttribute('data-topic');
+            currentPos = 'all';
+            // Reset POS filter buttons
+            var posBtns = document.querySelectorAll('#pos-filters button');
+            for (var p = 0; p < posBtns.length; p++) {
+              posBtns[p].classList.remove('active');
+            }
+            posBtns[0].classList.add('active');
+            renderVocabulary('vocabulary-list', currentTopic);
+          });
+        }
+      }
+
+      // POS filter buttons
+      var posContainer = document.getElementById('pos-filters');
+      if (posContainer) {
+        var posBtns = posContainer.querySelectorAll('button');
+        for (var p = 0; p < posBtns.length; p++) {
+          posBtns[p].addEventListener('click', function () {
+            for (var q = 0; q < posBtns.length; q++) {
+              posBtns[q].classList.remove('active');
+            }
+            this.classList.add('active');
+            currentPos = this.getAttribute('data-pos');
+            filterByPartOfSpeech('vocabulary-list', currentTopic, currentPos);
+          });
+        }
+      }
+
+      // Initial render
+      renderVocabulary('vocabulary-list', currentTopic);
+    })();
+  </script>
+</body>
+</html>

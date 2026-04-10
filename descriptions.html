@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Описания и письма — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Описания и письма</h1>
+    <p>Примеры описаний, рассказов и писем на чешском языке для подготовки к экзамену A2.</p>
+    <div id="desc-categories"></div>
+    <div id="desc-content"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="data/descriptions-data.js"></script>
+  <script src="js/descriptions.js"></script>
+  <script>
+    renderNav('descriptions.html');
+    renderDescriptionCategories('desc-categories', 'desc-content');
+  </script>
+</body>
+</html>

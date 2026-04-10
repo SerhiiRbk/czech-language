@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Диалоги — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Диалоги по темам экзамена</h1>
+    <p>Реалистичные диалоги с построчным переводом. Нажмите на выделенное слово для подсказки.</p>
+
+    <div class="tabs" id="topic-tabs"></div>
+
+    <div class="filter-buttons" id="dialogue-selector"></div>
+
+    <div id="dialogue-container"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="data/dialogues-data.js"></script>
+  <script src="js/dialogues.js"></script>
+  <script>
+    (function () {
+      renderNav('dialogues.html');
+
+      var data = window.DIALOGUES_DATA;
+      var topicKeys = data && data.topics ? Object.keys(data.topics) : [];
+
+      // Read ?topic= from URL
+      var params = new URLSearchParams(window.location.search);
+      var initialTopic = params.get('topic');
+      if (!initialTopic || topicKeys.indexOf(initialTopic) === -1) {
+        initialTopic = topicKeys[0] || 'introduction';
+      }
+
+      var currentTopic = initialTopic;
+
+      function getDialoguesForTopic(topic) {
+        if (!data || !data.topics || !data.topics[topic]) return [];
+        return data.topics[topic].dialogues || [];
+      }
+
+      function renderDialogueSelector(topic) {
+        var selector = document.getElementById('dialogue-selector');
+        if (!selector) return;
+        var dialogues = getDialoguesForTopic(topic);
+        var html = '';
+        for (var i = 0; i < dialogues.length; i++) {
+          var activeClass = i === 0 ? ' active' : '';
+          html += '<button class="' + activeClass + '" data-dialogue-id="' + dialogues[i].id + '">' + dialogues[i].title + '</button>';
+        }
+        selector.innerHTML = html;
+
+        var btns = selector.querySelectorAll('button');
+        for (var j = 0; j < btns.length; j++) {
+          btns[j].addEventListener('click', function () {
+            var allBtns = selector.querySelectorAll('button');
+            for (var k = 0; k < allBtns.length; k++) {
+              allBtns[k].classList.remove('active');
+            }
+            this.classList.add('active');
+            renderDialogue('dialogue-container', this.getAttribute('data-dialogue-id'));
+          });
+        }
+      }
+
+      // Render topic tabs
+      var tabsContainer = document.getElementById('topic-tabs');
+      if (tabsContainer && data && data.topics) {
+        var tabsHtml = '';
+        for (var i = 0; i < topicKeys.length; i++) {
+          var key = topicKeys[i];
+          var title = data.topics[key].title;
+          var activeClass = key === currentTopic ? ' class="active"' : '';
+          tabsHtml += '<button' + activeClass + ' data-topic="' + key + '">' + title + '</button>';
+        }
+        tabsContainer.innerHTML = tabsHtml;
+
+        var topicBtns = tabsContainer.querySelectorAll('button');
+        for (var j = 0; j < topicBtns.length; j++) {
+          topicBtns[j].addEventListener('click', function () {
+            for (var k = 0; k < topicBtns.length; k++) {
+              topicBtns[k].classList.remove('active');
+            }
+            this.classList.add('active');
+            currentTopic = this.getAttribute('data-topic');
+            renderDialogueSelector(currentTopic);
+            var dialogues = getDialoguesForTopic(currentTopic);
+            if (dialogues.length > 0) {
+              renderDialogue('dialogue-container', dialogues[0].id);
+            }
+          });
+        }
+      }
+
+      // Initial render
+      renderDialogueSelector(currentTopic);
+      var initialDialogues = getDialoguesForTopic(currentTopic);
+      if (initialDialogues.length > 0) {
+        renderDialogue('dialogue-container', initialDialogues[0].id);
+      }
+    })();
+  </script>
+</body>
+</html>

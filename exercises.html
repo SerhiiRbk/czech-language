@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Упражнения — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Упражнения подстановки</h1>
+    <p>Впишите правильную форму слова в пропуск. После ответа вы увидите правильный вариант и пояснение.</p>
+
+    <div class="tabs" id="exercise-tabs"></div>
+
+    <div id="exercises-container"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="data/exercises-data.js"></script>
+  <script src="js/exercises.js"></script>
+  <script>
+    (function () {
+      renderNav('exercises.html');
+
+      var data = window.EXERCISES_DATA;
+      var exercises = data && data.exercises ? data.exercises : [];
+
+      var params = new URLSearchParams(window.location.search);
+      var initialExId = params.get('exercise');
+      var currentIndex = 0;
+      for (var i = 0; i < exercises.length; i++) {
+        if (exercises[i].id === initialExId) {
+          currentIndex = i;
+          break;
+        }
+      }
+
+      var tabsContainer = document.getElementById('exercise-tabs');
+      if (tabsContainer && exercises.length > 0) {
+        var tabsHtml = '';
+        for (var j = 0; j < exercises.length; j++) {
+          var activeClass = j === currentIndex ? ' class="active"' : '';
+          tabsHtml += '<button' + activeClass + ' data-ex-index="' + j + '">' + exercises[j].title + '</button>';
+        }
+        tabsContainer.innerHTML = tabsHtml;
+
+        var tabBtns = tabsContainer.querySelectorAll('button');
+        for (var k = 0; k < tabBtns.length; k++) {
+          tabBtns[k].addEventListener('click', function () {
+            for (var m = 0; m < tabBtns.length; m++) {
+              tabBtns[m].classList.remove('active');
+            }
+            this.classList.add('active');
+            currentIndex = parseInt(this.getAttribute('data-ex-index'), 10);
+            initExercise('exercises-container', exercises[currentIndex].id);
+          });
+        }
+      }
+
+      if (exercises.length > 0) {
+        initExercise('exercises-container', exercises[currentIndex].id);
+      }
+    })();
+  </script>
+</body>
+</html>

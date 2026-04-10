@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Флэш-карточки — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Флэш-карточки</h1>
+    <p>Нажмите на карточку, чтобы увидеть перевод. Отмечайте слова как «Выучено» или «Повторить».</p>
+
+    <div class="tabs" id="topic-tabs"></div>
+
+    <div id="flashcards-container"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="data/vocabulary-data.js"></script>
+  <script src="js/flashcards.js"></script>
+  <script>
+    (function () {
+      renderNav('flashcards.html');
+
+      var data = window.VOCABULARY_DATA;
+      var topicKeys = data && data.topics ? Object.keys(data.topics) : [];
+
+      // Read ?topic= from URL
+      var params = new URLSearchParams(window.location.search);
+      var initialTopic = params.get('topic');
+      if (!initialTopic || topicKeys.indexOf(initialTopic) === -1) {
+        initialTopic = topicKeys[0] || 'introduction';
+      }
+
+      var currentTopic = initialTopic;
+
+      // Render topic tabs
+      var tabsContainer = document.getElementById('topic-tabs');
+      if (tabsContainer && data && data.topics) {
+        var tabsHtml = '';
+        for (var i = 0; i < topicKeys.length; i++) {
+          var key = topicKeys[i];
+          var title = data.topics[key].title;
+          var activeClass = key === currentTopic ? ' class="active"' : '';
+          tabsHtml += '<button' + activeClass + ' data-topic="' + key + '">' + title + '</button>';
+        }
+        tabsContainer.innerHTML = tabsHtml;
+
+        var topicBtns = tabsContainer.querySelectorAll('button');
+        for (var j = 0; j < topicBtns.length; j++) {
+          topicBtns[j].addEventListener('click', function () {
+            for (var k = 0; k < topicBtns.length; k++) {
+              topicBtns[k].classList.remove('active');
+            }
+            this.classList.add('active');
+            currentTopic = this.getAttribute('data-topic');
+            initFlashcards('flashcards-container', currentTopic);
+          });
+        }
+      }
+
+      // Initial render
+      initFlashcards('flashcards-container', currentTopic);
+    })();
+  </script>
+</body>
+</html>

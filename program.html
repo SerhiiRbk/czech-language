@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Учебная программа — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Учебная программа</h1>
+    <p>Структурированный план занятий от уровня A1 до A2, разбитый на тематические блоки.</p>
+    <div id="program-blocks"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="data/program-data.js"></script>
+  <script>
+    (function () {
+      renderNav('program.html');
+
+      var container = document.getElementById('program-blocks');
+      if (!container || !window.PROGRAM_DATA || !window.PROGRAM_DATA.blocks) {
+        if (container) {
+          container.innerHTML = '<p>Данные программы не найдены.</p>';
+        }
+        return;
+      }
+
+      var blocks = window.PROGRAM_DATA.blocks;
+      var html = '';
+
+      for (var i = 0; i < blocks.length; i++) {
+        var block = blocks[i];
+        html += '<section class="program-block">';
+        html += '<h2>' + escapeHtml(block.title) + '</h2>';
+
+        // Goals
+        if (block.goals && block.goals.length > 0) {
+          html += '<h3>Цели</h3><ul>';
+          for (var g = 0; g < block.goals.length; g++) {
+            html += '<li>' + escapeHtml(block.goals[g]) + '</li>';
+          }
+          html += '</ul>';
+        }
+
+        // Grammar topics
+        if (block.grammar && block.grammar.length > 0) {
+          html += '<h3>Грамматика</h3><ul>';
+          for (var gr = 0; gr < block.grammar.length; gr++) {
+            html += '<li>' + escapeHtml(block.grammar[gr]) + '</li>';
+          }
+          html += '</ul>';
+        }
+
+        // Links to sections
+        html += '<div class="program-links">';
+        html += '<a href="grammar.html" class="btn">📖 Грамматика</a>';
+        if (block.vocabulary) {
+          html += '<a href="vocabulary.html?topic=' + encodeURIComponent(block.vocabulary) + '" class="btn">📝 Словарь</a>';
+          html += '<a href="flashcards.html?topic=' + encodeURIComponent(block.vocabulary) + '" class="btn">🃏 Карточки</a>';
+        }
+        if (block.dialogues) {
+          html += '<a href="dialogues.html?topic=' + encodeURIComponent(block.dialogues) + '" class="btn">💬 Диалоги</a>';
+        }
+        if (block.quizIds) {
+          for (var q = 0; q < block.quizIds.length; q++) {
+            html += '<a href="quiz.html?quiz=' + encodeURIComponent(block.quizIds[q]) + '" class="btn">✅ Тест</a>';
+          }
+        }
+        if (block.exerciseIds) {
+          for (var e = 0; e < block.exerciseIds.length; e++) {
+            html += '<a href="exercises.html?exercise=' + encodeURIComponent(block.exerciseIds[e]) + '" class="btn">✏️ Упражнения</a>';
+          }
+        }
+        html += '</div>';
+
+        html += '</section>';
+      }
+
+      container.innerHTML = html;
+
+      function escapeHtml(str) {
+        var div = document.createElement('div');
+        div.textContent = str;
+        return div.innerHTML;
+      }
+    })();
+  </script>
+</body>
+</html>
