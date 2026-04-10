@@ -486,6 +486,124 @@
             russian: "Уважаемая Полиция Чешской Республики,\n\nхочу заявить о повреждении моего автомобиля. Меня зовут Алексей Новак, я проживаю по адресу Длоуга 8, Прага 1. Мой автомобиль марки Шкода Октавия, регистрационный номер 1A2 3456, был повреждён на парковке. Повреждение я обнаружил сегодня утром, 10 марта. Машина была припаркована на улице Корунни в Праге 3. Кто-то поцарапал левую дверь и разбил боковое зеркало. Виновник не оставил на месте никаких контактов. Мне нужен протокол о повреждении для страховой компании. Мой телефон 777 123 456. Я могу прийти в отделение в любое время.\n\nСпасибо за рассмотрение.\nС уважением,\nАлексей Новак"
           }
         ]
+      },
+      "exam_format": {
+        title: "Формат экзамена A2 для ПМЖ",
+        items: [
+          {
+            id: "exam_1",
+            title: "Структура экзамена",
+            czech: "Zkouška z češtiny na úrovni A2 má čtyři části. První část je čtení — trvá třicet minut a má váhu dvacet pět procent. Čtete krátké texty a odpovídáte na otázky. Druhá část je psaní — trvá třicet minut a má váhu dvacet pět procent. Musíte napsat krátkou zprávu, například email nebo dopis. Třetí část je poslech — trvá třicet minut a má váhu dvacet pět procent. Posloucháte nahrávky a odpovídáte na otázky. Čtvrtá část je mluvení — trvá deset až patnáct minut a má váhu dvacet pět procent. Představíte se, popíšete obrázek a zahrajete si rozhovor. Každá část je důležitá a musíte uspět ve všech čtyřech.",
+            russian: "Экзамен по чешскому языку на уровне A2 состоит из четырёх частей. Первая часть — чтение (čtení) — длится тридцать минут и составляет двадцать пять процентов. Вы читаете короткие тексты и отвечаете на вопросы. Вторая часть — письмо (psaní) — длится тридцать минут и составляет двадцать пять процентов. Нужно написать короткое сообщение, например email или письмо. Третья часть — аудирование (poslech) — длится тридцать минут и составляет двадцать пять процентов. Вы слушаете записи и отвечаете на вопросы. Четвёртая часть — говорение (mluvení) — длится десять-пятнадцать минут и составляет двадцать пять процентов. Вы представляетесь, описываете картинку и разыгрываете диалог. Каждая часть важна, и нужно сдать все четыре."
+          },
+          {
+            id: "exam_2",
+            title: "Стратегия сдачи экзамена",
+            czech: "Čtěte pozorně zadání každého úkolu. Nepište příliš krátce ani příliš dlouze — držte se požadovaného rozsahu. U poslechu si dělejte poznámky během nahrávky. U mluvení mluvte pomalu a jasně. Nebojte se chyb — důležité je, aby vám rozuměli. Před zkouškou si procvičte všechny čtyři části. Naučte se základní fráze pro každou situaci. Čtěte české texty každý den, alespoň deset minut. Poslouchejte české rádio nebo podcasty. Mluvte česky co nejvíce, i když děláte chyby. Dobře se vyspěte před zkouškou a přijďte včas.",
+            russian: "Внимательно читайте задание каждого упражнения. Не пишите слишком коротко и не слишком длинно — придерживайтесь требуемого объёма. На аудировании делайте заметки во время записи. На говорении говорите медленно и чётко. Не бойтесь ошибок — важно, чтобы вас понимали. Перед экзаменом потренируйте все четыре части. Выучите основные фразы для каждой ситуации. Читайте чешские тексты каждый день, хотя бы десять минут. Слушайте чешское радио или подкасты. Говорите по-чешски как можно больше, даже если делаете ошибки. Хорошо выспитесь перед экзаменом и приходите вовремя."
+          },
+          {
+            id: "exam_3",
+            title: "Критерии оценки",
+            czech: "Pro úspěšné složení zkoušky potřebujete šedesát procent v každé části. Nestačí mít dobrý výsledek celkově — musíte uspět ve čtení, psaní, poslechu i mluvení. Zkoušející hodnotí rozsah slovní zásoby — zda používáte různá slova. Hodnotí také gramatickou správnost — správné tvary slov a slovosled. Důležitá je komunikační schopnost — zda dokážete sdělit, co chcete. Hodnotí se také splnění úkolu — zda jste odpověděli na všechny otázky. U psaní je důležitý formát textu a správné oslovení. U mluvení se hodnotí výslovnost a plynulost. Připravte se na všechny typy úkolů a procvičujte pravidelně.",
+            russian: "Для успешной сдачи экзамена нужно набрать шестьдесят процентов в каждой части. Недостаточно иметь хороший результат в целом — нужно сдать чтение, письмо, аудирование и говорение. Экзаменаторы оценивают объём словарного запаса — используете ли вы разные слова. Также оценивают грамматическую правильность — правильные формы слов и порядок слов. Важна коммуникативная способность — можете ли вы передать то, что хотите. Оценивается также выполнение задания — ответили ли вы на все вопросы. В письме важен формат текста и правильное обращение. В говорении оценивают произношение и беглость. Готовьтесь ко всем типам заданий и тренируйтесь регулярно."
+          }
+        ]
+      },
+      "short_messages": {
+        title: "Короткие сообщения (SMS, email, записка)",
+        items: [
+          {
+            id: "msg_1",
+            title: "SMS другу — отмена встречи",
+            czech: "Ahoj, omlouvám se, ale dnes nemůžu přijít. Jsem nemocný a mám teplotu. Celý den ležím v posteli a beru léky. Můžeme se sejít zítra nebo pozítří? Dej mi vědět, kdy se ti to hodí. Moc se omlouvám za změnu plánu. Díky za pochopení!",
+            russian: "Привет, извини, но сегодня я не смогу прийти. Я заболел и у меня температура. Целый день лежу в кровати и принимаю лекарства. Можем встретиться завтра или послезавтра? Дай мне знать, когда тебе удобно. Очень извиняюсь за изменение планов. Спасибо за понимание!"
+          },
+          {
+            id: "msg_2",
+            title: "Email в школу ребёнка — отсутствие",
+            czech: "Dobrý den,\n\npíšu vám, protože můj syn Tomáš nebude zítra ve škole. Je nemocný a má teplotu třicet osm stupňů. K lékaři půjdeme dnes odpoledne. Prosím o omluvení jeho nepřítomnosti. Domácí úkoly mu pošlete prosím emailem. Jakmile bude zdravý, vrátí se do školy. Děkuji za pochopení.\n\nS pozdravem\nOlena Nováková",
+            russian: "Добрый день,\n\nпишу вам, потому что мой сын Томаш завтра не будет в школе. Он заболел и у него температура тридцать восемь градусов. К врачу мы пойдём сегодня после обеда. Прошу извинить его отсутствие. Домашние задания пришлите, пожалуйста, по электронной почте. Как только он выздоровеет, вернётся в школу. Спасибо за понимание.\n\nС уважением,\nОлена Новакова"
+          },
+          {
+            id: "msg_3",
+            title: "Записка соседу — шум",
+            czech: "Vážený sousede,\n\nprosím vás o ztišení hudby po desáté hodině večer. Každý večer je z vašeho bytu slyšet hlasitá hudba. Musím brzy ráno vstávat do práce a nemohu spát. Rozumím, že máte rád hudbu, ale prosím o ohleduplnost. Možná byste mohl používat sluchátka. Děkuji za pochopení a omlouvám se za obtěžování.\n\nVáš soused z bytu č. 5",
+            russian: "Уважаемый сосед,\n\nпрошу вас сделать музыку тише после десяти часов вечера. Каждый вечер из вашей квартиры слышна громкая музыка. Мне нужно рано утром вставать на работу, и я не могу спать. Я понимаю, что вы любите музыку, но прошу проявить уважение. Может быть, вы могли бы использовать наушники. Спасибо за понимание и извините за беспокойство.\n\nВаш сосед из квартиры № 5"
+          }
+        ]
+      },
+
+      "reading_tasks": {
+        title: "Чтение с пониманием (čtení s porozuměním)",
+        items: [
+          {
+            id: "read_1",
+            title: "Объявление о квартире",
+            czech: "Pronajmu byt 2+1 v Praze 3, ulice Korunní. Byt je ve třetím patře s výtahem. Má dva pokoje, kuchyň, koupelnu a balkon. Byt je zařízený — je tam postel, skříň, stůl a pohovka. V kuchyni je lednice a sporák. Nájem je dvanáct tisíc korun měsíčně plus energie. Kauce je jeden měsíční nájem. Byt je blízko metra a tramvaje. V okolí jsou obchody a park. Volat můžete na číslo 777 555 123, nejlépe odpoledne.\n\nOtázka: Kolik pokojů má byt? Odpověď: Byt má dva pokoje a kuchyň.\nOtázka: Kolik stojí nájem? Odpověď: Nájem stojí dvanáct tisíc korun měsíčně.\nOtázka: Je byt zařízený? Odpověď: Ano, byt je zařízený.\nOtázka: Kde je byt? Odpověď: Byt je v Praze 3, na ulici Korunní.",
+            russian: "Сдаю квартиру 2+1 в Праге 3, улица Корунни. Квартира на третьем этаже с лифтом. В ней две комнаты, кухня, ванная и балкон. Квартира меблирована — есть кровать, шкаф, стол и диван. На кухне холодильник и плита. Аренда — двенадцать тысяч крон в месяц плюс коммунальные услуги. Залог — одна месячная аренда. Квартира рядом с метро и трамваем. В окрестностях магазины и парк. Звонить можно по номеру 777 555 123, лучше после обеда.\n\nВопрос: Сколько комнат в квартире? Ответ: В квартире две комнаты и кухня.\nВопрос: Сколько стоит аренда? Ответ: Аренда стоит двенадцать тысяч крон в месяц.\nВопрос: Квартира меблирована? Ответ: Да, квартира меблирована.\nВопрос: Где находится квартира? Ответ: Квартира в Праге 3, на улице Корунни."
+          },
+          {
+            id: "read_2",
+            title: "Расписание врача",
+            czech: "Ordinace praktického lékaře MUDr. Jana Nováka. Ordinační hodiny: pondělí a středa od osmi do dvanácti hodin, úterý a čtvrtek od třinácti do sedmnácti hodin. V pátek je ordinace zavřená. Na vyšetření je nutné se objednat předem telefonicky. Telefon do ordinace: 222 333 444. Akutní případy přijímáme bez objednání v pondělí a středu od jedenácti do dvanácti. Ordinace se nachází na adrese Vinohradská 50, Praha 2, druhé patro. Prosíme pacienty, aby přinesli kartičku pojištěnce.\n\nOtázka: Kdy má doktor ordinační hodiny? Odpověď: V pondělí a středu ráno, v úterý a čtvrtek odpoledne.\nOtázka: Potřebuji se objednat? Odpověď: Ano, je nutné se objednat předem telefonicky.\nOtázka: Jaký je telefon do ordinace? Odpověď: Telefon je 222 333 444.",
+            russian: "Кабинет терапевта MUDr. Яна Новака. Часы приёма: понедельник и среда с восьми до двенадцати часов, вторник и четверг с тринадцати до семнадцати часов. В пятницу кабинет закрыт. На обследование необходимо записаться заранее по телефону. Телефон кабинета: 222 333 444. Срочные случаи принимаем без записи в понедельник и среду с одиннадцати до двенадцати. Кабинет находится по адресу Виноградская 50, Прага 2, второй этаж. Просим пациентов принести карточку страхования.\n\nВопрос: Когда у доктора часы приёма? Ответ: В понедельник и среду утром, во вторник и четверг после обеда.\nВопрос: Нужно ли записываться? Ответ: Да, нужно записаться заранее по телефону.\nВопрос: Какой телефон кабинета? Ответ: Телефон 222 333 444."
+          },
+          {
+            id: "read_3",
+            title: "Объявление в магазине",
+            czech: "Vážení zákazníci, oznamujeme změnu otevírací doby. Od prvního března bude náš obchod otevřen od pondělí do pátku od devíti do devatenácti hodin. V sobotu bude otevřeno od desíti do čtrnácti hodin. V neděli je zavřeno. Tento týden máme velký výprodej zimního oblečení — slevy až padesát procent. Akce platí do konce měsíce. Přijímáme platby kartou i hotově. Nově nabízíme věrnostní kartu — za každý nákup nad pět set korun získáte body. Těšíme se na vaši návštěvu!\n\nOtázka: Kdy je obchod otevřen v sobotu? Odpověď: V sobotu je otevřeno od desíti do čtrnácti hodin.\nOtázka: Jaké jsou slevy? Odpověď: Slevy jsou až padesát procent na zimní oblečení.\nOtázka: Je otevřeno v neděli? Odpověď: Ne, v neděli je zavřeno.\nOtázka: Jak mohu platit? Odpověď: Můžete platit kartou i hotově.",
+            russian: "Уважаемые покупатели, сообщаем об изменении часов работы. С первого марта наш магазин будет открыт с понедельника по пятницу с девяти до девятнадцати часов. В субботу открыто с десяти до четырнадцати часов. В воскресенье закрыто. На этой неделе у нас большая распродажа зимней одежды — скидки до пятидесяти процентов. Акция действует до конца месяца. Мы принимаем оплату картой и наличными. Теперь мы предлагаем карту лояльности — за каждую покупку свыше пятисот крон вы получаете баллы. Ждём вас!\n\nВопрос: Когда магазин открыт в субботу? Ответ: В субботу открыто с десяти до четырнадцати часов.\nВопрос: Какие скидки? Ответ: Скидки до пятидесяти процентов на зимнюю одежду.\nВопрос: Открыто ли в воскресенье? Ответ: Нет, в воскресенье закрыто.\nВопрос: Как можно оплатить? Ответ: Можно оплатить картой и наличными."
+          }
+        ]
+      },
+
+      "oral_exam": {
+        title: "Устная часть экзамена (mluvení)",
+        items: [
+          {
+            id: "oral_1",
+            title: "Представление себя (1-2 минуты)",
+            czech: "Jmenuji se Alexej Novák. Je mi třicet dva let. Pocházím z Ruska, z města Petrohrad. V České republice žiji tři roky. Bydlím v Praze, v městské části Vinohrady. Pracuji jako programátor v české firmě. Mám přítelkyni, která je z Ukrajiny. Nemáme děti, ale máme kočku. Ve volném čase rád sportuji a čtu knihy. Chodím do posilovny třikrát týdně. Učím se česky, protože chci získat trvalý pobyt. Chodím do jazykové školy a doma se učím s učebnicí. Česky mluvím asi rok a půl.",
+            russian: "Меня зовут Алексей Новак. Мне тридцать два года. Я родом из России, из города Санкт-Петербург. В Чешской Республике я живу три года. Я живу в Праге, в районе Виноградов. Я работаю программистом в чешской фирме. У меня есть подруга, она с Украины. У нас нет детей, но есть кошка. В свободное время я люблю заниматься спортом и читать книги. Я хожу в спортзал три раза в неделю. Я учу чешский, потому что хочу получить постоянное проживание. Я хожу в языковую школу и дома учусь по учебнику. По-чешски я говорю около полутора лет."
+          },
+          {
+            id: "oral_2",
+            title: "Описание картинки",
+            czech: "Na obrázku vidím rodinu v parku. Vlevo je muž, který sedí na lavičce a čte noviny. Vpravo je žena, která si hraje s malým dítětem. Uprostřed je velký strom. Pod stromem leží pes. Myslím, že je léto, protože lidé mají krátké oblečení. Počasí je hezké a svítí slunce. Vypadá to jako víkendový den. V pozadí vidím jezero a hory. Je tam také cyklostezka, kde jede člověk na kole. Rodina vypadá šťastně a odpočívá.\n\nNa druhém obrázku vidím kavárnu. U stolu sedí dvě ženy a pijí kávu. Na stole jsou dva šálky a dort. Jedna žena se směje a druhá něco vypráví. V kavárně je útulno a na stěnách jsou obrazy. Za oknem vidím ulici s lidmi.\n\nNa třetím obrázku vidím kuchyni. Muž vaří večeři. Na sporáku je hrnec a pánev. Na stole leží zelenina — rajčata, papriky a cibule. Muž má zástěru a vypadá spokojeně.",
+            russian: "На картинке я вижу семью в парке. Слева мужчина, который сидит на скамейке и читает газету. Справа женщина, которая играет с маленьким ребёнком. Посередине большое дерево. Под деревом лежит собака. Я думаю, что сейчас лето, потому что люди в лёгкой одежде. Погода хорошая, светит солнце. Похоже на выходной день. На заднем плане я вижу озеро и горы. Там также есть велодорожка, по которой едет человек на велосипеде. Семья выглядит счастливой и отдыхает.\n\nНа второй картинке я вижу кафе. За столом сидят две женщины и пьют кофе. На столе две чашки и торт. Одна женщина смеётся, а другая что-то рассказывает. В кафе уютно, на стенах висят картины. За окном видна улица с людьми.\n\nНа третьей картинке я вижу кухню. Мужчина готовит ужин. На плите стоит кастрюля и сковорода. На столе лежат овощи — помидоры, перец и лук. На мужчине фартук, и он выглядит довольным."
+          },
+          {
+            id: "oral_3",
+            title: "Ролевая ситуация",
+            czech: "Situace 1 — U lékaře:\nPacient: Dobrý den, pane doktore. Necítím se dobře.\nLékař: Dobrý den. Co vás trápí?\nPacient: Bolí mě hlava a mám rýmu. Také mám teplotu.\nLékař: Jak dlouho máte tyto příznaky?\nPacient: Asi tři dny. Můžete mi předepsat nějaké léky?\nLékař: Ano, předepíšu vám léky. Potřebujete také odpočinek.\n\nSituace 2 — V obchodě:\nZákazník: Dobrý den, hledám zimní bundu.\nProdavač: Dobrý den. Jakou velikost nosíte?\nZákazník: Nosím velikost L. Máte něco v černé barvě?\nProdavač: Ano, tady máme černou bundu. Stojí dva tisíce korun.\nZákazník: Mohu si ji vyzkoušet? Kde je kabinka?\nProdavač: Samozřejmě, kabinky jsou vzadu.\n\nSituace 3 — Na nádraží:\nCestující: Dobrý den, chtěl bych koupit jízdenku do Brna.\nPokladní: Jednosměrnou nebo zpáteční?\nCestující: Zpáteční, prosím. Kdy jede nejbližší vlak?\nPokladní: Nejbližší vlak jede v deset hodin. Cesta trvá dvě a půl hodiny.\nCestující: Kolik stojí zpáteční jízdenka?\nPokladní: Tři sta padesát korun. Platíte kartou nebo hotově?",
+            russian: "Ситуация 1 — У врача:\nПациент: Добрый день, доктор. Я плохо себя чувствую.\nВрач: Добрый день. Что вас беспокоит?\nПациент: У меня болит голова и насморк. Также у меня температура.\nВрач: Как давно у вас эти симптомы?\nПациент: Около трёх дней. Вы можете выписать мне лекарства?\nВрач: Да, я выпишу вам лекарства. Вам также нужен отдых.\n\nСитуация 2 — В магазине:\nПокупатель: Добрый день, я ищу зимнюю куртку.\nПродавец: Добрый день. Какой размер вы носите?\nПокупатель: Я ношу размер L. У вас есть что-нибудь чёрного цвета?\nПродавец: Да, вот чёрная куртка. Она стоит две тысячи крон.\nПокупатель: Могу я её примерить? Где примерочная?\nПродавец: Конечно, примерочные сзади.\n\nСитуация 3 — На вокзале:\nПассажир: Добрый день, я бы хотел купить билет до Брно.\nКассир: В одну сторону или туда и обратно?\nПассажир: Туда и обратно, пожалуйста. Когда ближайший поезд?\nКассир: Ближайший поезд в десять часов. Дорога занимает два с половиной часа.\nПассажир: Сколько стоит билет туда и обратно?\nКассир: Триста пятьдесят крон. Платите картой или наличными?"
+          }
+        ]
+      },
+
+      "picture_descriptions": {
+        title: "Описание картинок для экзамена",
+        items: [
+          {
+            id: "pic_1",
+            title: "Семья в парке",
+            czech: "Na obrázku vidím rodinu v parku. Je krásný slunečný den a obloha je modrá. Uprostřed stojí mladá žena v červených šatech a drží za ruku malou holčičku. Holčička má asi čtyři roky a jí zmrzlinu. Vlevo sedí muž na dece a hraje si s malým chlapcem. Chlapec má míč a směje se. Vedle nich leží velký hnědý pes. V pozadí jsou vysoké stromy a květiny. Vpravo je dětské hřiště s houpačkami. Na lavičce sedí starší žena a čte knihu. Rodina vypadá šťastně a užívá si víkend v přírodě. Myslím, že je léto, protože všichni mají lehké oblečení.",
+            russian: "На картинке я вижу семью в парке. Прекрасный солнечный день, небо голубое. Посередине стоит молодая женщина в красном платье и держит за руку маленькую девочку. Девочке около четырёх лет, и она ест мороженое. Слева на покрывале сидит мужчина и играет с маленьким мальчиком. У мальчика мяч, и он смеётся. Рядом с ними лежит большая коричневая собака. На заднем плане высокие деревья и цветы. Справа детская площадка с качелями. На скамейке сидит пожилая женщина и читает книгу. Семья выглядит счастливой и наслаждается выходными на природе. Я думаю, что сейчас лето, потому что все в лёгкой одежде."
+          },
+          {
+            id: "pic_2",
+            title: "Улица города",
+            czech: "Na obrázku vidím rušnou městskou ulici. Po obou stranách ulice jsou vysoké domy s obchody v přízemí. Vlevo je pekárna s čerstvým chlebem ve výloze. Vedle pekárny je lékárna se zeleným křížem. Vpravo je kavárna s venkovní terasou, kde sedí lidé a pijí kávu. Po chodníku jde žena s kočárkem a starší pán se psem. Na silnici jede tramvaj a za ní jedou dvě auta. U přechodu pro chodce čeká skupina lidí. Na rohu ulice stojí policista a řídí dopravu. Počasí je oblačné, ale neprší. Některé stromy podél ulice mají žluté listy, takže je asi podzim. Ulice je čistá a vypadá příjemně.",
+            russian: "На картинке я вижу оживлённую городскую улицу. По обеим сторонам улицы высокие дома с магазинами на первом этаже. Слева пекарня со свежим хлебом в витрине. Рядом с пекарней аптека с зелёным крестом. Справа кафе с летней террасой, где сидят люди и пьют кофе. По тротуару идёт женщина с коляской и пожилой мужчина с собакой. По дороге едет трамвай, а за ним два автомобиля. У пешеходного перехода ждёт группа людей. На углу улицы стоит полицейский и регулирует движение. Погода облачная, но дождя нет. На некоторых деревьях вдоль улицы жёлтые листья, так что, наверное, осень. Улица чистая и выглядит приятно."
+          },
+          {
+            id: "pic_3",
+            title: "Кухня",
+            czech: "Na obrázku vidím velkou moderní kuchyni. Uprostřed je velký dřevěný stůl se čtyřmi židlemi. Na stole leží čerstvé ovoce — jablka, banány a pomeranče. U sporáku stojí žena a vaří polévku. Má na sobě modrou zástěru a míchá v hrnci vařečkou. Na sporáku je také pánev s masem. Vedle sporáku je pracovní deska s nakrájenou zeleninou — mrkví, cibulí a česnekem. Na stěně visí police s kořením a kuchařskými knihami. V rohu stojí velká bílá lednice s magnety a fotkami. U okna je dřez s čistým nádobím. Na parapetu stojí květina v květináči. V kuchyni je útulno a voní to jídlem. Žena vypadá spokojeně a vaří s radostí.",
+            russian: "На картинке я вижу большую современную кухню. Посередине большой деревянный стол с четырьмя стульями. На столе лежат свежие фрукты — яблоки, бананы и апельсины. У плиты стоит женщина и варит суп. На ней синий фартук, и она помешивает в кастрюле ложкой. На плите также сковорода с мясом. Рядом с плитой рабочая поверхность с нарезанными овощами — морковью, луком и чесноком. На стене висит полка со специями и кулинарными книгами. В углу стоит большой белый холодильник с магнитами и фотографиями. У окна раковина с чистой посудой. На подоконнике стоит цветок в горшке. На кухне уютно и пахнет едой. Женщина выглядит довольной и готовит с удовольствием."
+          }
+        ]
       }
     }
   };

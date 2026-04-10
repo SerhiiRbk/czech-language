@@ -24,7 +24,7 @@ describe('renderPhrases', () => {
   it('renders all categories when category is "all"', () => {
     window.renderPhrases('phrases-container', 'all');
     const groups = document.querySelectorAll('#phrases-container .phrase-category-group');
-    expect(groups.length).toBe(6);
+    expect(groups.length).toBe(7);
   });
 
   it('renders category titles in Russian', () => {

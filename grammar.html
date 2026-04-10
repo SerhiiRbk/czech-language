@@ -15,20 +15,59 @@
     <h1>Грамматические таблицы</h1>
     <p>Таблицы склонений существительных и прилагательных, спряжения глаголов, возвратные частицы se/si.</p>
 
-    <div class="tabs" id="gender-tabs">
-      <button class="active" data-gender="masculine">Мужской род</button>
-      <button data-gender="feminine">Женский род</button>
-      <button data-gender="neuter">Средний род</button>
-      <button data-gender="adjective">Прилагательные</button>
-      <button data-gender="verbs">Глаголы</button>
-      <button data-gender="note_question_words">Вопросы</button>
-      <button data-gender="note_place_time">Место и время</button>
-      <button data-gender="note_numbers">Числительные</button>
-      <button data-gender="note_prepositions">Предлоги</button>
-      <button data-gender="note_conjunctions">Союзы</button>
-      <button data-gender="note_comparison">Сравнение</button>
-      <button data-gender="note_pronouns">Местоимения</button>
-      <button data-gender="note_weather">Погода</button>
+    <div class="grammar-nav" id="gender-tabs">
+      <div class="grammar-nav-group">
+        <span class="grammar-nav-label">Склонения</span>
+        <div class="grammar-nav-buttons">
+          <button class="active" data-gender="masculine">Муж. род</button>
+          <button data-gender="feminine">Жен. род</button>
+          <button data-gender="neuter">Ср. род</button>
+          <button data-gender="adjective">Прилагат.</button>
+        </div>
+      </div>
+      <div class="grammar-nav-group">
+        <span class="grammar-nav-label">Глаголы</span>
+        <div class="grammar-nav-buttons">
+          <button data-gender="verbs">Спряжения</button>
+          <button data-gender="note_modal_verbs">Модальные</button>
+          <button data-gender="note_conditional">Условное</button>
+          <button data-gender="note_past_tense">Прош. время</button>
+          <button data-gender="note_negation">Отрицание</button>
+          <button data-gender="note_prefixes">Приставки</button>
+        </div>
+      </div>
+      <div class="grammar-nav-group">
+        <span class="grammar-nav-label">Части речи</span>
+        <div class="grammar-nav-buttons">
+          <button data-gender="note_pronouns">Местоимения</button>
+          <button data-gender="note_prepositions">Предлоги</button>
+          <button data-gender="note_conjunctions">Союзы</button>
+          <button data-gender="note_numbers">Числительные</button>
+          <button data-gender="note_comparison">Сравнение</button>
+          <button data-gender="note_question_words">Вопросы</button>
+        </div>
+      </div>
+      <div class="grammar-nav-group">
+        <span class="grammar-nav-label">Правила</span>
+        <div class="grammar-nav-buttons">
+          <button data-gender="note_word_order">Порядок слов</button>
+          <button data-gender="note_verb_governance">Управление</button>
+          <button data-gender="note_vowel_changes">Чередования</button>
+          <button data-gender="note_place_time">Место и время</button>
+          <button data-gender="note_weather">Погода</button>
+        </div>
+      </div>
+      <div class="grammar-nav-group">
+        <span class="grammar-nav-label">Экзамен</span>
+        <div class="grammar-nav-buttons">
+          <button data-gender="note_exam_cliches">Клише</button>
+          <button data-gender="note_forms_blanks">Бланки</button>
+          <button data-gender="note_listening_prep">Аудирование</button>
+          <button data-gender="note_russian_mistakes">Ошибки рус.</button>
+          <button data-gender="note_false_friends">Ложные друзья</button>
+          <button data-gender="note_mnemonics">Мнемоника</button>
+        </div>
+      </div>
     </div>
 
     <div id="grammar-tables"></div>
@@ -41,6 +80,7 @@
   <script src="js/nav.js"></script>
   <script src="js/progress.js"></script>
   <script src="data/grammar-data.js"></script>
+  <script src="data/grammar-data-extra.js"></script>
   <script src="data/grammar-examples-data.js"></script>
   <script src="js/grammar.js"></script>
   <script>

@@ -1729,6 +1729,299 @@
             ]
           }
         ]
+      },
+      {
+        id: "modal_verbs",
+        title: "Модальные глаголы",
+        description: "Модальные глаголы — одни из самых частых в чешском языке. Они используются с инфинитивом основного глагола.",
+        sections: [
+          {
+            subtitle: "muset — должен, обязан",
+            explanation: "Спряжение в настоящем времени: musím, musíš, musí, musíme, musíte, musí. Прошедшее время: musel jsem, musel jsi, musel, museli jsme, museli jste, museli.",
+            examples: [
+              { czech: "Musím jít k lékaři.", russian: "Я должен идти к врачу." },
+              { czech: "Musíte vyplnit formulář.", russian: "Вы должны заполнить формуляр." },
+              { czech: "Musíš se učit každý den.", russian: "Ты должен учиться каждый день." },
+              { czech: "Musíme odejít v osm.", russian: "Мы должны уйти в восемь." },
+              { czech: "Musel jsem dlouho čekat.", russian: "Мне пришлось долго ждать." },
+              { czech: "Museli jsme zaplatit pokutu.", russian: "Нам пришлось заплатить штраф." }
+            ]
+          },
+          {
+            subtitle: "moci/moct — мочь",
+            explanation: "Спряжение в настоящем времени: můžu/mohu, můžeš, může, můžeme, můžete, můžou/mohou. Прошедшее время: mohl jsem, mohl jsi, mohl, mohli jsme, mohli jste, mohli.",
+            examples: [
+              { czech: "Můžete mi pomoct?", russian: "Вы можете мне помочь?" },
+              { czech: "Nemůžu přijít.", russian: "Я не могу прийти." },
+              { czech: "Můžeš mi zavolat?", russian: "Можешь мне позвонить?" },
+              { czech: "Můžeme se sejít zítra.", russian: "Мы можем встретиться завтра." },
+              { czech: "Mohl jsem to udělat dřív.", russian: "Я мог это сделать раньше." },
+              { czech: "Nemohli jsme najít cestu.", russian: "Мы не могли найти дорогу." }
+            ]
+          },
+          {
+            subtitle: "smět — сметь, иметь право",
+            explanation: "Спряжение в настоящем времени: smím, smíš, smí, smíme, smíte, smí. Часто используется в отрицательной форме для запретов.",
+            examples: [
+              { czech: "Smím tady parkovat?", russian: "Можно здесь парковаться?" },
+              { czech: "Nesmíte kouřit.", russian: "Вам нельзя курить." },
+              { czech: "Smím se zeptat?", russian: "Можно спросить?" },
+              { czech: "Tady se nesmí fotografovat.", russian: "Здесь нельзя фотографировать." },
+              { czech: "Nesmíš tam chodit.", russian: "Тебе нельзя туда ходить." },
+              { czech: "Smíme vstoupit?", russian: "Можно войти?" }
+            ]
+          },
+          {
+            subtitle: "chtít — хотеть",
+            explanation: "Спряжение в настоящем времени: chci, chceš, chce, chceme, chcete, chtějí. Кондиционал: chtěl bych, chtěl bys, chtěl by, chtěli bychom, chtěli byste, chtěli by.",
+            examples: [
+              { czech: "Chci se naučit česky.", russian: "Хочу выучить чешский." },
+              { czech: "Chtěl bych zaplatit.", russian: "Я хотел бы заплатить." },
+              { czech: "Chceš jít do kina?", russian: "Хочешь пойти в кино?" },
+              { czech: "Chtěli bychom objednat.", russian: "Мы хотели бы заказать." },
+              { czech: "Nechci tam jít.", russian: "Не хочу туда идти." },
+              { czech: "Co chcete k pití?", russian: "Что хотите выпить?" }
+            ]
+          },
+          {
+            subtitle: "Порядок слов с модальными глаголами",
+            explanation: "Модальный глагол + инфинитив: Musím jít. Chci spát. В прошедшем времени: musel jsem jít. Вспомогательный глагол стоит на 2-м месте.",
+            examples: [
+              { czech: "Musím jít do práce.", russian: "Должен идти на работу." },
+              { czech: "Chci koupit nové auto.", russian: "Хочу купить новую машину." },
+              { czech: "Musel jsem jít k lékaři.", russian: "Мне пришлось идти к врачу." },
+              { czech: "Nemohl jsem spát.", russian: "Я не мог спать." },
+              { czech: "Chtěl bych si objednat kávu.", russian: "Я хотел бы заказать кофе." },
+              { czech: "Včera jsem musel dlouho pracovat.", russian: "Вчера мне пришлось долго работать." }
+            ]
+          }
+        ]
+      },
+      {
+        id: "negation",
+        title: "Отрицание в чешском языке",
+        description: "Чешский язык использует двойное отрицание — это отличается от русского. Отрицательная частица ne- присоединяется к глаголу.",
+        sections: [
+          {
+            subtitle: "Отрицание глаголов",
+            explanation: "Отрицательная частица ne- присоединяется к глаголу слитно: nejsem (я не есть), nemám (не имею), nerozumím (не понимаю), nechci (не хочу), nevím (не знаю).",
+            examples: [
+              { czech: "Nejsem student.", russian: "Я не студент." },
+              { czech: "Nemám čas.", russian: "У меня нет времени." },
+              { czech: "Nerozumím česky.", russian: "Я не понимаю по-чешски." },
+              { czech: "Nechci jít domů.", russian: "Не хочу идти домой." },
+              { czech: "Nevím, kde to je.", russian: "Не знаю, где это." },
+              { czech: "Nemluvím anglicky.", russian: "Я не говорю по-английски." }
+            ]
+          },
+          {
+            subtitle: "Двойное отрицание",
+            explanation: "В чешском языке используется двойное отрицание: отрицательное местоимение/наречие + отрицательный глагол. Nikdy jsem tam nebyl. Nic nevím. Nikoho neznám. Nikde to není.",
+            examples: [
+              { czech: "Nikdy jsem tam nebyl.", russian: "Я никогда там не был." },
+              { czech: "Nic nevím.", russian: "Ничего не знаю." },
+              { czech: "Nikoho neznám.", russian: "Никого не знаю." },
+              { czech: "Nikde to není.", russian: "Нигде этого нет." },
+              { czech: "Nikam nechci jít.", russian: "Никуда не хочу идти." },
+              { czech: "Nikdo nepřišel.", russian: "Никто не пришёл." }
+            ]
+          },
+          {
+            subtitle: "Отрицательные местоимения и наречия",
+            explanation: "nikdo (никто), nic (ничего), nikde (нигде), nikdy (никогда), nikam (никуда), žádný (никакой). Все требуют отрицательного глагола!",
+            examples: [
+              { czech: "Nikdo tady není.", russian: "Здесь никого нет." },
+              { czech: "Nic jsem nejedl.", russian: "Я ничего не ел." },
+              { czech: "Nikde nemůžu najít klíče.", russian: "Нигде не могу найти ключи." },
+              { czech: "Nikdy neříkej nikdy.", russian: "Никогда не говори никогда." },
+              { czech: "Nemám žádné peníze.", russian: "У меня нет никаких денег." },
+              { czech: "Žádný problém!", russian: "Никаких проблем!" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "past_tense",
+        title: "Прошедшее время: правила образования",
+        description: "Прошедшее время в чешском образуется с помощью l-причастия и вспомогательного глагола být. Согласуется по роду и числу.",
+        sections: [
+          {
+            subtitle: "Образование l-причастия",
+            explanation: "Инфинитив → l-причастие: dělat→dělal, mluvit→mluvil, číst→četl, jít→šel, jet→jel, být→byl. Женский род: -a (dělala), средний: -o (dělalo), мн.ч. м.р.: -i (dělali), мн.ч. ж.р.: -y (dělaly).",
+            examples: [
+              { czech: "dělat → dělal, dělala, dělalo, dělali", russian: "делать → делал, делала, делало, делали" },
+              { czech: "mluvit → mluvil, mluvila, mluvilo, mluvili", russian: "говорить → говорил, говорила, говорило, говорили" },
+              { czech: "číst → četl, četla, četlo, četli", russian: "читать → читал, читала, читало, читали" },
+              { czech: "jít → šel, šla, šlo, šli", russian: "идти → шёл, шла, шло, шли" },
+              { czech: "být → byl, byla, bylo, byli", russian: "быть → был, была, было, были" },
+              { czech: "psát → psal, psala, psalo, psali", russian: "писать → писал, писала, писало, писали" }
+            ]
+          },
+          {
+            subtitle: "Вспомогательный глагол být",
+            explanation: "Формы: jsem, jsi, —, jsme, jste, —. В 3-м лице (он/она/оно, они) вспомогательный глагол НЕ используется! Šel jsem. Šla jsi. Šel (без jsem!).",
+            examples: [
+              { czech: "Šel jsem do obchodu.", russian: "Я ходил в магазин." },
+              { czech: "Šla jsi domů?", russian: "Ты ходила домой?" },
+              { czech: "Šel do práce.", russian: "Он ходил на работу." },
+              { czech: "Šli jsme na výlet.", russian: "Мы ходили на экскурсию." },
+              { czech: "Byli jste v Praze?", russian: "Вы были в Праге?" },
+              { czech: "Přišli pozdě.", russian: "Они пришли поздно." }
+            ]
+          },
+          {
+            subtitle: "Порядок слов",
+            explanation: "Вспомогательный глагол jsem/jsi/jsme/jste стоит на 2-м месте в предложении. Včera jsem šel do kina. Šel jsem včera do kina.",
+            examples: [
+              { czech: "Včera jsem šel do kina.", russian: "Вчера я ходил в кино." },
+              { czech: "Šel jsem včera do kina.", russian: "Я ходил вчера в кино." },
+              { czech: "V pondělí jsme byli v muzeu.", russian: "В понедельник мы были в музее." },
+              { czech: "Ráno jsem vstal v šest.", russian: "Утром я встал в шесть." },
+              { czech: "Co jsi dělal včera?", russian: "Что ты делал вчера?" },
+              { czech: "Kam jste jeli o víkendu?", russian: "Куда вы ездили на выходных?" }
+            ]
+          },
+          {
+            subtitle: "Неправильные l-причастия",
+            explanation: "Некоторые глаголы имеют неправильные формы l-причастия: jít→šel, jet→jel, číst→četl, jíst→jedl, moci→mohl, říct→řekl, vzít→vzal, najít→našel.",
+            examples: [
+              { czech: "jít → šel (šla, šli)", russian: "идти → шёл" },
+              { czech: "jet → jel (jela, jeli)", russian: "ехать → ехал" },
+              { czech: "číst → četl (četla, četli)", russian: "читать → читал" },
+              { czech: "jíst → jedl (jedla, jedli)", russian: "есть → ел" },
+              { czech: "moci → mohl (mohla, mohli)", russian: "мочь → мог" },
+              { czech: "říct → řekl (řekla, řekli)", russian: "сказать → сказал" },
+              { czech: "vzít → vzal (vzala, vzali)", russian: "взять → взял" },
+              { czech: "najít → našel (našla, našli)", russian: "найти → нашёл" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "false_friends",
+        title: "Ложные друзья переводчика (русский → чешский)",
+        description: "Слова, которые звучат похоже на русские, но означают совсем другое. Знание этих слов поможет избежать ошибок и недоразумений.",
+        sections: [
+          {
+            subtitle: "Самые опасные ложные друзья",
+            explanation: "čerstvý = свежий (не чёрствый!), pozor = внимание (не позор!), ovoce = фрукты (не овощи!), zelenina = овощи, záchod = туалет (не заход!), rodina = семья (не родина!), vlast = родина, město = город (не место!), místo = место, život = жизнь (не живот!), břicho = живот.",
+            examples: [
+              { czech: "čerstvý chléb", russian: "свежий хлеб (не чёрствый!)" },
+              { czech: "Pozor! Vlak přijíždí.", russian: "Внимание! Поезд прибывает. (не позор!)" },
+              { czech: "Kupte si čerstvé ovoce.", russian: "Купите свежие фрукты. (не овощи!)" },
+              { czech: "Kde je záchod?", russian: "Где туалет? (не заход!)" },
+              { czech: "Moje rodina je velká.", russian: "Моя семья большая. (не родина!)" },
+              { czech: "Bydlím v krásném městě.", russian: "Живу в красивом городе. (не месте!)" },
+              { czech: "Život je krásný.", russian: "Жизнь прекрасна. (не живот!)" },
+              { czech: "Bolí mě břicho.", russian: "У меня болит живот." },
+              { czech: "Mám rád zeleninu.", russian: "Я люблю овощи." },
+              { czech: "Miluju svou vlast.", russian: "Люблю свою родину." },
+              { czech: "Na tomto místě stál starý dům.", russian: "На этом месте стоял старый дом." },
+              { czech: "stolice = стул (мед.) / табуретка", russian: "stůl = стол (совпадает!)" }
+            ]
+          },
+          {
+            subtitle: "Похожие но разные",
+            explanation: "sklep = подвал (не склеп!), hřbitov = кладбище, úžasný = потрясающий (не ужасный!), hrozný = ужасный, krásný = красивый (не красный!), červený = красный, horký = горячий (не горький!), hořký = горький.",
+            examples: [
+              { czech: "Víno je ve sklepě.", russian: "Вино в подвале. (не в склепе!)" },
+              { czech: "To je úžasné!", russian: "Это потрясающе! (не ужасно!)" },
+              { czech: "Ten film byl hrozný.", russian: "Тот фильм был ужасный." },
+              { czech: "Krásná žena.", russian: "Красивая женщина. (не красная!)" },
+              { czech: "Červený svetr.", russian: "Красный свитер." },
+              { czech: "Horký čaj.", russian: "Горячий чай. (не горький!)" },
+              { czech: "Hořká čokoláda.", russian: "Горький шоколад." },
+              { czech: "Hřbitov je za městem.", russian: "Кладбище за городом." },
+              { czech: "Čerstvý vzduch.", russian: "Свежий воздух. (не чёрствый!)" },
+              { czech: "Dívka je moc krásná.", russian: "Девушка очень красивая." }
+            ]
+          },
+          {
+            subtitle: "Слова-совпадения (настоящие друзья)",
+            explanation: "Некоторые слова совпадают или почти совпадают: čaj, student, telefon, autobus, metro, park, sport, muzeum, hotel, restaurace.",
+            examples: [
+              { czech: "Dáte si čaj?", russian: "Будете чай?" },
+              { czech: "Jsem student.", russian: "Я студент." },
+              { czech: "Kde je můj telefon?", russian: "Где мой телефон?" },
+              { czech: "Jedu autobusem.", russian: "Еду на автобусе." },
+              { czech: "Pojedeme metrem.", russian: "Поедем на метро." },
+              { czech: "Jdeme do parku.", russian: "Идём в парк." },
+              { czech: "Mám rád sport.", russian: "Я люблю спорт." },
+              { czech: "Navštívili jsme muzeum.", russian: "Мы посетили музей." },
+              { czech: "Bydlíme v hotelu.", russian: "Мы живём в отеле." },
+              { czech: "Rezervoval jsem stůl v restauraci.", russian: "Я забронировал стол в ресторане." }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mnemonics",
+        title: "Мнемонические приёмы для запоминания",
+        description: "Приёмы быстрого запоминания грамматики и лексики. Ассоциации, рифмы и группировки помогают учить чешский эффективнее.",
+        sections: [
+          {
+            subtitle: "Падежи: запоминаем порядок",
+            explanation: "Nominativ-Genitiv-Dativ-Akuzativ-Vokativ-Lokál-Instrumentál. Мнемоника: «Но Где Дать Акулу? Вот Лови Инструментом!» (Н-Г-Д-А-В-Л-И).",
+            examples: [
+              { czech: "1. Nominativ — kdo? co?", russian: "Кто? Что? (именительный)" },
+              { czech: "2. Genitiv — koho? čeho?", russian: "Кого? Чего? (родительный)" },
+              { czech: "3. Dativ — komu? čemu?", russian: "Кому? Чему? (дательный)" },
+              { czech: "4. Akuzativ — koho? co?", russian: "Кого? Что? (винительный)" },
+              { czech: "5. Vokativ — oslovení", russian: "Обращение (звательный)" },
+              { czech: "6. Lokál — o kom? o čem?", russian: "О ком? О чём? (предложный)" },
+              { czech: "7. Instrumentál — kým? čím?", russian: "Кем? Чем? (творительный)" }
+            ]
+          },
+          {
+            subtitle: "Род существительных: как определить",
+            explanation: "М.р.: согласный на конце (dům, stůl, vlak). Ж.р.: -a, -e, -ost (žena, růže, radost). Ср.р.: -o, -í, -e (město, nádraží, moře). Исключения запоминаем отдельно.",
+            examples: [
+              { czech: "dům, stůl, vlak, telefon — ten", russian: "М.р.: оканчиваются на согласный → ten (тот)" },
+              { czech: "žena, škola, Praha — ta", russian: "Ж.р.: окончание -a → ta (та)" },
+              { czech: "růže, ulice, restaurace — ta", russian: "Ж.р.: окончание -e → ta (та)" },
+              { czech: "radost, kost, nemoc — ta", russian: "Ж.р.: окончание -ost → ta (та)" },
+              { czech: "město, auto, okno — to", russian: "Ср.р.: окончание -o → to (то)" },
+              { czech: "nádraží, náměstí, pondělí — to", russian: "Ср.р.: окончание -í → to (то)" },
+              { czech: "moře, letiště, srdce — to", russian: "Ср.р.: окончание -e (ср.р.) → to (то)" }
+            ]
+          },
+          {
+            subtitle: "Глаголы движения: пары",
+            explanation: "jít/chodit (пешком), jet/jezdit (транспорт), letět/létat (летать), nést/nosit (нести), vézt/vozit (везти). Первый = однократно, второй = многократно.",
+            examples: [
+              { czech: "jít → chodit (пешком)", russian: "Jdu do školy. / Chodím do školy každý den." },
+              { czech: "jet → jezdit (транспорт)", russian: "Jedu do Prahy. / Jezdím do Prahy často." },
+              { czech: "letět → létat (летать)", russian: "Letím do Londýna. / Létám často." },
+              { czech: "nést → nosit (нести)", russian: "Nesu tašku. / Nosím brýle." },
+              { czech: "vézt → vozit (везти)", russian: "Vezu děti do školy. / Vozím je každý den." },
+              { czech: "běžet → běhat (бежать)", russian: "Běžím na autobus. / Běhám každé ráno." }
+            ]
+          },
+          {
+            subtitle: "Предлоги: визуальная схема",
+            explanation: "DO коробки (внутрь, genitiv), V коробке (внутри, lokál), NA коробку (на поверхность, akuzativ), NA коробке (на поверхности, lokál), Z коробки (изнутри, genitiv), OD коробки (от, genitiv).",
+            examples: [
+              { czech: "DO + genitiv → Jdu do obchodu.", russian: "Внутрь → Иду в магазин." },
+              { czech: "V + lokál → Jsem v obchodě.", russian: "Внутри → Я в магазине." },
+              { czech: "NA + akuzativ → Jdu na poštu.", russian: "На поверхность (направление) → Иду на почту." },
+              { czech: "NA + lokál → Jsem na poště.", russian: "На поверхности (место) → Я на почте." },
+              { czech: "Z + genitiv → Jdu z obchodu.", russian: "Изнутри → Иду из магазина." },
+              { czech: "OD + genitiv → Jdu od lékaře.", russian: "От → Иду от врача." }
+            ]
+          },
+          {
+            subtitle: "Числительные: ритм",
+            explanation: "jeden, dva, tři, čtyři, pět — первая пятёрка. Šest, sedm, osm, devět, deset — вторая пятёрка. Десятки: dvacet, třicet, čtyřicet — корень + -cet/-icet. Padesát, šedesát — корень + -desát.",
+            examples: [
+              { czech: "1–5: jeden, dva, tři, čtyři, pět", russian: "Первая пятёрка — запоминаем ритмом" },
+              { czech: "6–10: šest, sedm, osm, devět, deset", russian: "Вторая пятёрка — продолжаем ритм" },
+              { czech: "20, 30, 40: dvacet, třicet, čtyřicet", russian: "Корень числа + -cet/-icet" },
+              { czech: "50, 60, 70, 80, 90: padesát, šedesát, sedmdesát, osmdesát, devadesát", russian: "Корень числа + -desát" },
+              { czech: "21: dvacet jedna, 35: třicet pět", russian: "Десятки + единицы (без дефиса)" },
+              { czech: "100: sto, 1000: tisíc", russian: "Круглые числа — запоминаем отдельно" }
+            ]
+          }
+        ]
       }
     ]
   };

@@ -342,6 +342,80 @@ button.primary:hover, .btn.primary:hover {
   color: var(--color-primary);
 }
 
+/* ===== Grammar Grouped Nav ===== */
+.grammar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.grammar-nav-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.grammar-nav-label {
+  display: inline-block;
+  min-width: 90px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6c757d;
+  padding-top: 0.45rem;
+  flex-shrink: 0;
+}
+
+.grammar-nav-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.grammar-nav-buttons button {
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 0.3rem 0.65rem;
+  background: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #495057;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.grammar-nav-buttons button:hover {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.grammar-nav-buttons button.active {
+  background: var(--color-primary, #2563eb);
+  color: #fff;
+  border-color: var(--color-primary, #2563eb);
+}
+
+@media (max-width: 600px) {
+  .grammar-nav-group {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .grammar-nav-label {
+    min-width: auto;
+    padding-top: 0;
+  }
+  .grammar-nav-buttons button {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.5rem;
+  }
+}
+
 /* ===== Flashcard 3D ===== */
 .card-container {
   perspective: 1000px;

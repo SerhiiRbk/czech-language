@@ -256,6 +256,36 @@
           { id: "ev_39", czech: "Kde je supermarket?", russian: "Где супермаркет?", situation: "Вопрос о местонахождении магазина", formality: "neutral" },
           { id: "ev_40", czech: "Chci si stěžovat", russian: "Я хочу подать жалобу", situation: "Выражение недовольства обслуживанием", formality: "formal" }
         ]
+      },
+      "exam_speech": {
+        title: "Фразы для экзамена",
+        phrases: [
+          { id: "ex_1", czech: "Chtěl/Chtěla bych mluvit o...", russian: "Я бы хотел(а) рассказать о...", situation: "Начало монолога на устной части экзамена", formality: "formal" },
+          { id: "ex_2", czech: "Za prvé... za druhé... za třetí...", russian: "Во-первых... во-вторых... в-третьих...", situation: "Структурирование монолога", formality: "neutral" },
+          { id: "ex_3", czech: "Podle mého názoru...", russian: "По моему мнению...", situation: "Выражение собственного мнения", formality: "formal" },
+          { id: "ex_4", czech: "Myslím si, že...", russian: "Я думаю, что...", situation: "Выражение мнения в разговоре", formality: "neutral" },
+          { id: "ex_5", czech: "Souhlasím s tím, že...", russian: "Я согласен с тем, что...", situation: "Выражение согласия с аргументом", formality: "formal" },
+          { id: "ex_6", czech: "Nesouhlasím, protože...", russian: "Я не согласен, потому что...", situation: "Вежливое несогласие с аргументацией", formality: "formal" },
+          { id: "ex_7", czech: "Na jedné straně... na druhé straně...", russian: "С одной стороны... с другой стороны...", situation: "Рассмотрение двух точек зрения", formality: "formal" },
+          { id: "ex_8", czech: "Například...", russian: "Например...", situation: "Приведение примера в монологе", formality: "neutral" },
+          { id: "ex_9", czech: "Kromě toho...", russian: "Кроме того...", situation: "Добавление аргумента", formality: "neutral" },
+          { id: "ex_10", czech: "Co se týče... (+ genitiv)", russian: "Что касается...", situation: "Переход к новой теме в монологе", formality: "formal" },
+          { id: "ex_11", czech: "Ve srovnání s... (+ instrumental)", russian: "По сравнению с...", situation: "Сравнение двух вещей или ситуаций", formality: "formal" },
+          { id: "ex_12", czech: "Na rozdíl od... (+ genitiv)", russian: "В отличие от...", situation: "Противопоставление", formality: "formal" },
+          { id: "ex_13", czech: "Celkově si myslím, že...", russian: "В целом я думаю, что...", situation: "Подведение итога монолога", formality: "formal" },
+          { id: "ex_14", czech: "Na závěr bych chtěl/chtěla říct...", russian: "В заключение я бы хотел(а) сказать...", situation: "Завершение монолога", formality: "formal" },
+          { id: "ex_15", czech: "Promiňte, nerozuměl/nerozuměla jsem.", russian: "Извините, я не понял(а).", situation: "Переспрос на экзамене", formality: "formal" },
+          { id: "ex_16", czech: "Můžete to zopakovat, prosím?", russian: "Можете повторить, пожалуйста?", situation: "Просьба повторить вопрос", formality: "formal" },
+          { id: "ex_17", czech: "Můžete mluvit pomaleji?", russian: "Можете говорить медленнее?", situation: "Просьба говорить медленнее", formality: "formal" },
+          { id: "ex_18", czech: "Nevím přesně, ale myslím, že...", russian: "Я не знаю точно, но думаю, что...", situation: "Когда не уверены в ответе", formality: "neutral" },
+          { id: "ex_19", czech: "Začnu tím, že...", russian: "Начну с того, что...", situation: "Начало структурированного ответа", formality: "formal" },
+          { id: "ex_20", czech: "Také bych chtěl/chtěla dodat, že...", russian: "Также я бы хотел(а) добавить, что...", situation: "Добавление информации к ответу", formality: "formal" },
+          { id: "ex_21", czech: "Mám pocit, že...", russian: "У меня ощущение, что...", situation: "Выражение субъективного мнения", formality: "neutral" },
+          { id: "ex_22", czech: "Naopak...", russian: "Наоборот...", situation: "Противопоставление предыдущему утверждению", formality: "neutral" },
+          { id: "ex_23", czech: "Jak se řekne '...' česky?", russian: "Как сказать '...' по-чешски?", situation: "Когда не знаете слово на экзамене", formality: "neutral" },
+          { id: "ex_24", czech: "Shrnutě a podtrženě...", russian: "Подводя итог...", situation: "Резюмирование сказанного", formality: "formal" },
+          { id: "ex_25", czech: "Děkuji za pozornost.", russian: "Спасибо за внимание.", situation: "Завершение монолога на экзамене", formality: "formal" }
+        ]
       }
     }
   };
