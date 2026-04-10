@@ -88,6 +88,8 @@
       html += '<h3>' + escapeHtml(item.title) + '</h3>';
       html += '<details><summary>Показать текст</summary>';
       html += '<div class="desc-text">' + escapeHtml(item.czech).replace(/\n/g, '<br>') + '</div>';
+      var wordCount = item.czech.trim().split(/\s+/).length;
+      html += '<div class="desc-word-count">' + wordCount + ' слов</div>';
       html += '<div class="desc-text-ru">' + escapeHtml(item.russian).replace(/\n/g, '<br>') + '</div>';
       html += '</details>';
       html += '</div>';

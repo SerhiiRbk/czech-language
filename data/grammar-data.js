@@ -927,6 +927,53 @@
         ]
       },
       {
+        id: "umet_vs_znat",
+        title: "umět vs. znát vs. vědět",
+        description: "Три глагола, которые часто путают: umět (уметь), znát (знать — знакомство), vědět (знать — факт). Каждый имеет своё значение и употребление.",
+        sections: [
+          {
+            subtitle: "umět — уметь (навык, способность)",
+            explanation: "Используется, когда речь идёт об умении, навыке, способности что-то делать. После umět стоит инфинитив глагола. Umět = мочь благодаря навыку.",
+            examples: [
+              { czech: "Umím plavat.", russian: "Я умею плавать." },
+              { czech: "Umíš vařit?", russian: "Ты умеешь готовить?" },
+              { czech: "Neumím česky.", russian: "Я не умею говорить по-чешски." },
+              { czech: "Umí hrát na kytaru.", russian: "Он умеет играть на гитаре." }
+            ]
+          },
+          {
+            subtitle: "znát — знать (знакомство, опыт + akuzativ)",
+            explanation: "Используется, когда речь идёт о знакомстве с человеком, местом, предметом. Требует прямое дополнение (akuzativ). Znát = знать через личный опыт.",
+            examples: [
+              { czech: "Znám toho člověka.", russian: "Я знаю этого человека." },
+              { czech: "Znáš Prahu?", russian: "Ты знаешь Прагу?" },
+              { czech: "Neznám to slovo.", russian: "Я не знаю это слово." }
+            ]
+          },
+          {
+            subtitle: "vědět — знать (факт, информация)",
+            explanation: "Используется, когда речь идёт о знании факта. Часто с придаточным предложением (že, kde, kdy, jak). Vědět = знать информацию.",
+            examples: [
+              { czech: "Vím, kde bydlíš.", russian: "Я знаю, где ты живёшь." },
+              { czech: "Nevím, kolik to stojí.", russian: "Я не знаю, сколько это стоит." },
+              { czech: "Víš, kdy přijede vlak?", russian: "Ты знаешь, когда приедет поезд?" }
+            ]
+          },
+          {
+            subtitle: "Сравнение: как выбрать правильный глагол",
+            explanation: "umět + инфинитив (умение делать). znát + существительное/местоимение (знакомство). vědět + придаточное предложение (факт). Примеры сравнения:",
+            examples: [
+              { czech: "Umím česky. (= умею говорить)", russian: "Навык, способность." },
+              { czech: "Znám češtinu. (= знаком с языком)", russian: "Знакомство, опыт." },
+              { czech: "Vím, že čeština je těžká. (= знаю факт)", russian: "Знание факта." }
+            ]
+          }
+        ]
+      }
+    ],
+
+    grammarNotes: [
+      {
         id: "se_si_particles",
         title: "Возвратные частицы se и si",
         description: "Возвратные частицы se и si — важная часть чешской грамматики. Они не являются самостоятельными словами, а «прикрепляются» к глаголу, меняя его значение.",
@@ -973,66 +1020,15 @@
             subtitle: "se vs. si: как отличить",
             explanation: "Если глагол отвечает на вопрос «кого? что? (себя)» — используется se (akuzativ). Если глагол отвечает на вопрос «кому? (себе)» — используется si (dativ). Некоторые глаголы существуют в обоих вариантах с разным значением.",
             examples: [
-              { czech: "učit se (учиться) vs. učit si (нет такого)", russian: "se — действие на себя" },
+              { czech: "учиться = učit se (se — действие на себя)", russian: "se = akuzativ (себя)" },
               { czech: "myslet (думать) vs. myslet si (считать, полагать)", russian: "si добавляет оттенок «для себя»" },
               { czech: "vzít (взять) vs. vzít si (взять себе)", russian: "si = для собственной пользы" },
               { czech: "hrát (играть) vs. hrát si (играть для удовольствия)", russian: "si = для себя, ради удовольствия" },
               { czech: "dělat (делать) vs. dělat si (делать себе, позволять себе)", russian: "Nedělej si starosti. — Не переживай." }
             ]
-          }
-        ]
-      },
-      {
-        id: "umet_vs_znat",
-        title: "umět vs. znát vs. vědět",
-        description: "Три глагола, которые часто путают: umět (уметь), znát (знать — знакомство), vědět (знать — факт). Каждый имеет своё значение и употребление.",
-        sections: [
-          {
-            subtitle: "umět — уметь (навык, способность)",
-            explanation: "Используется, когда речь идёт об умении, навыке, способности что-то делать. После umět стоит инфинитив глагола. Umět = мочь благодаря навыку.",
-            examples: [
-              { czech: "Umím plavat.", russian: "Я умею плавать." },
-              { czech: "Umíš vařit?", russian: "Ты умеешь готовить?" },
-              { czech: "Neumím česky.", russian: "Я не умею говорить по-чешски." },
-              { czech: "Umí hrát na kytaru.", russian: "Он умеет играть на гитаре." }
-            ]
           },
           {
-            subtitle: "znát — знать (знакомство, опыт + akuzativ)",
-            explanation: "Используется, когда речь идёт о знакомстве с человеком, местом, предметом. Требует прямое дополнение (akuzativ). Znát = знать через личный опыт.",
-            examples: [
-              { czech: "Znám toho člověka.", russian: "Я знаю этого человека." },
-              { czech: "Znáš Prahu?", russian: "Ты знаешь Прагу?" },
-              { czech: "Neznám to slovo.", russian: "Я не знаю это слово." }
-            ]
-          },
-          {
-            subtitle: "vědět — знать (факт, информация)",
-            explanation: "Используется, когда речь идёт о знании факта. Часто с придаточным предложением (že, kde, kdy, jak). Vědět = знать информацию.",
-            examples: [
-              { czech: "Vím, kde bydlíš.", russian: "Я знаю, где ты живёшь." },
-              { czech: "Nevím, kolik to stojí.", russian: "Я не знаю, сколько это стоит." },
-              { czech: "Víš, kdy přijede vlak?", russian: "Ты знаешь, когда приедет поезд?" }
-            ]
-          },
-          {
-            subtitle: "Сравнение: как выбрать правильный глагол",
-            explanation: "umět + инфинитив (умение делать). znát + существительное/местоимение (знакомство). vědět + придаточное предложение (факт). Примеры сравнения:",
-            examples: [
-              { czech: "Umím česky. (= умею говорить)", russian: "Навык, способность." },
-              { czech: "Znám češtinu. (= знаком с языком)", russian: "Знакомство, опыт." },
-              { czech: "Vím, že čeština je těžká. (= знаю факт)", russian: "Знание факта." }
-            ]
-          }
-        ]
-      },
-      {
-        id: "only_se_si_verbs",
-        title: "Глаголы, употребляющиеся только с se или si",
-        description: "Некоторые чешские глаголы существуют только в возвратной форме — без se или si они не употребляются. Другие глаголы меняют значение при добавлении se/si.",
-        sections: [
-          {
-            subtitle: "Только с se",
+            subtitle: "Глаголы только с se",
             explanation: "Эти глаголы не существуют без частицы se. Они всегда возвратные.",
             examples: [
               { czech: "bát se", russian: "бояться" },
@@ -1048,7 +1044,7 @@
             ]
           },
           {
-            subtitle: "Только с si",
+            subtitle: "Глаголы только с si",
             explanation: "Эти глаголы не существуют без частицы si. Они всегда употребляются с si.",
             examples: [
               { czech: "stěžovat si", russian: "жаловаться" },
@@ -1057,7 +1053,7 @@
             ]
           },
           {
-            subtitle: "Меняют значение с se/si",
+            subtitle: "Глаголы, меняющие значение с se/si",
             explanation: "Эти глаголы существуют и без возвратной частицы, но при добавлении se или si их значение меняется.",
             examples: [
               { czech: "myslet (думать) vs. myslet si (считать, полагать)", russian: "si добавляет оттенок личного мнения" },
@@ -1067,10 +1063,7 @@
             ]
           }
         ]
-      }
-    ],
-
-    grammarNotes: [
+      },
       {
         id: "question_words",
         title: "Вопросительные слова",
@@ -1961,7 +1954,7 @@
         sections: [
           {
             subtitle: "Падежи: запоминаем порядок",
-            explanation: "Nominativ-Genitiv-Dativ-Akuzativ-Vokativ-Lokál-Instrumentál. Мнемоника: «Но Где Дать Акулу? Вот Лови Инструментом!» (Н-Г-Д-А-В-Л-И).",
+            explanation: "Nominativ-Genitiv-Dativ-Akuzativ-Vokativ-Lokál-Instrumentál. Мнемоника: «Но Где Добыть Акулу? Вот Лови Инструментом!» (Н-Г-Д-А-В-Л-И).",
             examples: [
               { czech: "1. Nominativ — kdo? co?", russian: "Кто? Что? (именительный)" },
               { czech: "2. Genitiv — koho? čeho?", russian: "Кого? Чего? (родительный)" },
@@ -2019,6 +2012,68 @@
               { czech: "50, 60, 70, 80, 90: padesát, šedesát, sedmdesát, osmdesát, devadesát", russian: "Корень числа + -desát" },
               { czech: "21: dvacet jedna, 35: třicet pět", russian: "Десятки + единицы (без дефиса)" },
               { czech: "100: sto, 1000: tisíc", russian: "Круглые числа — запоминаем отдельно" }
+            ]
+          },
+          {
+            subtitle: "Неправильное мн.ч.: группировка по типу",
+            explanation: "Запоминайте неправильные формы группами по типу изменения. Группа 1: полная смена корня. Группа 2: чередование гласных. Группа 3: особые окончания.",
+            examples: [
+              { czech: "Смена корня: člověk → lidé, dítě → děti", russian: "Корень полностью меняется — запоминаем парами" },
+              { czech: "Чередование: přítel → přátelé, bratr → bratři", russian: "í→á, a→ři — чередование внутри корня" },
+              { czech: "Особые: oko → oči, ucho → uši", russian: "Парные органы: oko/ucho — запоминаем вместе" },
+              { czech: "Rok → roky (обычно) / léta (о возрасте)", russian: "Kolik je vám let? (léta = годы жизни)" },
+              { czech: "Kůň → koně, dům → domy", russian: "ů → o при склонении — общее правило" }
+            ]
+          },
+          {
+            subtitle: "do/na/v с конкретными местами",
+            explanation: "Запомните группами: DO + genitiv (внутрь закрытого), NA + akuzativ (на открытое/учреждение), V + lokál (внутри). Мнемоника: DO = дверь открываю, NA = наверх кладу, V = внутри сижу.",
+            examples: [
+              { czech: "DO: do školy, do obchodu, do kina, do nemocnice", russian: "Внутрь здания → DO (дверь открываю)" },
+              { czech: "NA: na poštu, na úřad, na nádraží, na letiště", russian: "Учреждения/открытые места → NA (наверх)" },
+              { czech: "V: v obchodě, v kině, v nemocnici, v restauraci", russian: "Внутри здания → V (внутри сижу)" },
+              { czech: "NA: na Moravě, na Slovensku, na Ukrajině", russian: "Регионы/острова → NA (на поверхности)" },
+              { czech: "V: v Praze, v Česku, v Německu, v Rusku", russian: "Города/страны → V (внутри границ)" },
+              { czech: "Исключения: na poště (но: do pošty), na policii (но: do policie)", russian: "Некоторые учреждения используют NA даже для 'где'" }
+            ]
+          },
+          {
+            subtitle: "Упражнение: просклоняй слово по падежам",
+            explanation: "Возьмите любое существительное и просклоняйте его по всем 7 падежам. Используйте вопросы-подсказки. Начните с простых слов (pán, žena, město), потом переходите к сложным. Делайте это вслух каждый день по 5 минут.",
+            examples: [
+              { czech: "1. Nominativ (kdo? co?): To je pán.", russian: "Кто это? Это пан. → Подставьте своё слово." },
+              { czech: "2. Genitiv (koho? čeho?): Bez pána.", russian: "Без кого? Без пана. → Без ___." },
+              { czech: "3. Dativ (komu? čemu?): Dám to pánovi.", russian: "Кому? Пану. → Дам это ___." },
+              { czech: "4. Akuzativ (koho? co?): Vidím pána.", russian: "Кого вижу? Пана. → Вижу ___." },
+              { czech: "5. Vokativ (oslovení): Pane!", russian: "Обращение: Пане! → ___!" },
+              { czech: "6. Lokál (o kom? o čem?): O pánovi.", russian: "О ком? О пане. → О ___." },
+              { czech: "7. Instrumentál (kým? čím?): S pánem.", russian: "С кем? С паном. → С ___." }
+            ]
+          },
+          {
+            subtitle: "Упражнение: цепочка падежей в предложении",
+            explanation: "Составьте 7 предложений с одним словом, используя каждый падеж. Это тренирует автоматизм. Пример со словом 'kamarád' (друг):",
+            examples: [
+              { czech: "N: Kamarád přišel. (Друг пришёл.)", russian: "Nominativ — подлежащее" },
+              { czech: "G: Bez kamaráda je smutno. (Без друга грустно.)", russian: "Genitiv — без кого?" },
+              { czech: "D: Dal jsem kamarádovi knihu. (Дал другу книгу.)", russian: "Dativ — кому?" },
+              { czech: "A: Vidím kamaráda. (Вижу друга.)", russian: "Akuzativ — кого?" },
+              { czech: "V: Kamaráde, pojď sem! (Друг, иди сюда!)", russian: "Vokativ — обращение" },
+              { czech: "L: Mluvím o kamarádovi. (Говорю о друге.)", russian: "Lokál — о ком?" },
+              { czech: "I: Jdu s kamarádem. (Иду с другом.)", russian: "Instrumentál — с кем?" }
+            ]
+          },
+          {
+            subtitle: "Упражнение: подставь правильный падеж",
+            explanation: "Прочитайте предложение и определите, какой падеж нужен. Проверьте себя по вопросу. Тренируйтесь каждый день с новыми словами.",
+            examples: [
+              { czech: "Jdu do ___ (obchod). → obchodu (G)", russian: "Куда? Do + genitiv. Obchod → obchodu." },
+              { czech: "Dám to ___ (matka). → matce (D)", russian: "Кому? Dativ. Matka → matce." },
+              { czech: "Vidím ___ (učitel). → učitele (A)", russian: "Кого? Akuzativ одуш. Učitel → učitele." },
+              { czech: "Bydlím v ___ (Praha). → Praze (L)", russian: "Где? V + lokál. Praha → Praze (h→z)." },
+              { czech: "Jedu ___ (auto). → autem (I)", russian: "Чем? Instrumentál. Auto → autem." },
+              { czech: "To je kniha ___ (sestra). → sestry (G)", russian: "Чья? Genitiv. Sestra → sestry." },
+              { czech: "___ (doktor), pomozte mi! → Doktore (V)", russian: "Обращение! Vokativ. Doktor → doktore." }
             ]
           }
         ]

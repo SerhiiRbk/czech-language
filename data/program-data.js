@@ -291,6 +291,78 @@
         dialogues: "shopping",
         quizIds: ["quiz_food"],
         exerciseIds: ["ex_food_1"]
+      },
+      {
+        id: "block_17",
+        title: "Условное наклонение и вежливость",
+        goals: [
+          "Образовывать условное наклонение (bych, bys, by, bychom, byste)",
+          "Использовать вежливые просьбы (Chtěl bych, Mohl byste)",
+          "Строить условные предложения с kdyby"
+        ],
+        grammar: [
+          "Условное наклонение: l-причастие + bych/bys/by/bychom/byste",
+          "Конструкции с kdyby (kdybych, kdybys, kdyby...)",
+          "Вежливые формы: Chtěl bych, Mohl byste, Bylo by možné"
+        ],
+        vocabulary: "introduction",
+        dialogues: "introduction",
+        quizIds: ["quiz_grammar_conditional"],
+        exerciseIds: ["ex_grammar_cond"]
+      },
+      {
+        id: "block_18",
+        title: "Будущее время и приставочные глаголы",
+        goals: [
+          "Различать будущее совершенных и несовершенных глаголов",
+          "Понимать значение основных приставок (při-, od-, vy-, na-, za-)",
+          "Образовывать новые глаголы с помощью приставок"
+        ],
+        grammar: [
+          "Несовершенные: budu + инфинитив (budu psát)",
+          "Совершенные: настоящее время = будущее (napíšu)",
+          "Приставки: při-, od-, vy-, na-, za-, pře-, pro-, roz-, s-"
+        ],
+        vocabulary: "work",
+        dialogues: "work",
+        quizIds: ["quiz_grammar_future"],
+        exerciseIds: ["ex_grammar_future"]
+      },
+      {
+        id: "block_19",
+        title: "Порядок слов и управление глаголов",
+        goals: [
+          "Правильно размещать энклитики на второй позиции",
+          "Знать управление основных глаголов (предлог + падеж)",
+          "Строить сложные предложения с который (který)"
+        ],
+        grammar: [
+          "Правило второй позиции для энклитик",
+          "Порядок энклитик: jsem → se/si → mi/ti/mu",
+          "Управление: myslet na, starat se o, souhlasit s, pocházet z"
+        ],
+        vocabulary: "introduction",
+        dialogues: "introduction",
+        quizIds: ["quiz_grammar_word_order", "quiz_grammar_prepositions"],
+        exerciseIds: ["ex_grammar_prep"]
+      },
+      {
+        id: "block_20",
+        title: "Подготовка к экзамену",
+        goals: [
+          "Знать структуру экзамена A2 для ПМЖ",
+          "Уметь заполнять формуляры и бланки",
+          "Владеть клише для устной и письменной части"
+        ],
+        grammar: [
+          "Структура письма: обращение → вступление → основная часть → заключение → подпись",
+          "Алгоритм описания картинки: 5 шагов",
+          "Фразы-связки: za prvé, kromě toho, podle mého názoru, na závěr"
+        ],
+        vocabulary: "government",
+        dialogues: "government",
+        quizIds: ["quiz_grammar_conditional"],
+        exerciseIds: ["ex_grammar_cond"]
       }
     ]
   };

@@ -1235,6 +1235,57 @@
             explanation: "Dát si + akuzativ. Půllitr → půllitry (akuzativ мн.ч.)."
           }
         ]
+      },
+      {
+        id: "ex_grammar_cond",
+        title: "Грамматика: Условное наклонение",
+        topic: "grammar",
+        items: [
+          { id: "egc1", sentence: "Chtěl {___} kávu.", answer: "bych", acceptableAnswers: ["bych"], hint: "частица: já", explanation: "Já → bych. Chtěl bych = я бы хотел." },
+          { id: "egc2", sentence: "Mohli {___} počkat?", answer: "byste", acceptableAnswers: ["byste"], hint: "частица: vy", explanation: "Vy → byste. Mohli byste = вы бы могли." },
+          { id: "egc3", sentence: "Šli {___} do kina.", answer: "bychom", acceptableAnswers: ["bychom"], hint: "частица: my", explanation: "My → bychom. Šli bychom = мы бы пошли." },
+          { id: "egc4", sentence: "{___} měl čas, šel bych na výlet.", answer: "Kdybych", acceptableAnswers: ["Kdybych", "kdybych"], hint: "если бы: já", explanation: "Kdyby + já = kdybych. Если бы я имел время..." },
+          { id: "egc5", sentence: "Rád {___} zaplatil.", answer: "bych", acceptableAnswers: ["bych"], hint: "частица: já", explanation: "Já → bych. Rád bych zaplatil = я бы хотел заплатить." },
+          { id: "egc6", sentence: "{___} pršelo, zůstali bychom doma.", answer: "Kdyby", acceptableAnswers: ["Kdyby", "kdyby"], hint: "если бы: ono", explanation: "Kdyby + 3-е лицо = kdyby. Если бы шёл дождь..." },
+          { id: "egc7", sentence: "Mohl {___} mi pomoci?", answer: "bys", acceptableAnswers: ["bys"], hint: "частица: ty", explanation: "Ty → bys. Mohl bys = ты бы мог." },
+          { id: "egc8", sentence: "Chtěla {___} si objednat.", answer: "bych", acceptableAnswers: ["bych"], hint: "частица: já", explanation: "Já (жен.) → bych. Chtěla bych = я бы хотела." },
+          { id: "egc9", sentence: "Řekl {___}, že souhlasí.", answer: "by", acceptableAnswers: ["by"], hint: "частица: on", explanation: "On → by. Řekl by = он бы сказал." },
+          { id: "egc10", sentence: "{___} chtěli, mohli byste přijít.", answer: "Kdybyste", acceptableAnswers: ["Kdybyste", "kdybyste"], hint: "если бы: vy", explanation: "Kdyby + vy = kdybyste. Если бы вы хотели..." }
+        ]
+      },
+      {
+        id: "ex_grammar_prep",
+        title: "Грамматика: Предлоги и падежи",
+        topic: "grammar",
+        items: [
+          { id: "egp1", sentence: "Myslím {___} tebe.", answer: "na", acceptableAnswers: ["na"], hint: "предлог", explanation: "Myslet NA + akuzativ. Думаю о тебе." },
+          { id: "egp2", sentence: "Čekám {___} autobus.", answer: "na", acceptableAnswers: ["na"], hint: "предлог", explanation: "Čekat NA + akuzativ. Жду автобус." },
+          { id: "egp3", sentence: "Starám se {___} děti.", answer: "o", acceptableAnswers: ["o"], hint: "предлог", explanation: "Starat se O + akuzativ. Забочусь о детях." },
+          { id: "egp4", sentence: "Souhlasím {___} vámi.", answer: "s", acceptableAnswers: ["s"], hint: "предлог", explanation: "Souhlasit S + instrumentál. Согласен с вами." },
+          { id: "egp5", sentence: "Pocházím {___} Ruska.", answer: "z", acceptableAnswers: ["z"], hint: "предлог", explanation: "Pocházet Z + genitiv. Родом из России." },
+          { id: "egp6", sentence: "Těším se {___} dovolenou.", answer: "na", acceptableAnswers: ["na"], hint: "предлог", explanation: "Těšit se NA + akuzativ. Жду отпуск." },
+          { id: "egp7", sentence: "Zajímám se {___} historii.", answer: "o", acceptableAnswers: ["o"], hint: "предлог", explanation: "Zajímat se O + akuzativ. Интересуюсь историей." },
+          { id: "egp8", sentence: "Bojím se {___} děti.", answer: "o", acceptableAnswers: ["o"], hint: "предлог", explanation: "Bát se O + akuzativ (бояться за). Боюсь за детей." },
+          { id: "egp9", sentence: "Seznámil jsem se {___} kolegy.", answer: "s", acceptableAnswers: ["s"], hint: "предлог", explanation: "Seznámit se S + instrumentál. Познакомился с коллегами." },
+          { id: "egp10", sentence: "Vracím se {___} práce.", answer: "z", acceptableAnswers: ["z"], hint: "предлог", explanation: "Vracet se Z + genitiv. Возвращаюсь с работы." }
+        ]
+      },
+      {
+        id: "ex_grammar_future",
+        title: "Грамматика: Будущее время",
+        topic: "grammar",
+        items: [
+          { id: "egf1", sentence: "{___} ti e-mail.", answer: "Napíšu", acceptableAnswers: ["Napíšu", "napíšu"], hint: "napsat, já", explanation: "Napsat — совершенный. Будущее = napíšu (не budu napsat!)." },
+          { id: "egf2", sentence: "{___} číst knihu.", answer: "Budu", acceptableAnswers: ["Budu", "budu"], hint: "číst, já", explanation: "Číst — несовершенный. Будущее = budu + číst." },
+          { id: "egf3", sentence: "{___} nové auto.", answer: "Koupím", acceptableAnswers: ["Koupím", "koupím"], hint: "koupit, já", explanation: "Koupit — совершенный. Будущее = koupím." },
+          { id: "egf4", sentence: "{___} pracovat celý den.", answer: "Budeme", acceptableAnswers: ["Budeme", "budeme"], hint: "pracovat, my", explanation: "Pracovat — несовершенный. Будущее = budeme + pracovat." },
+          { id: "egf5", sentence: "{___} zítra v pět.", answer: "Přijdu", acceptableAnswers: ["Přijdu", "přijdu"], hint: "přijít, já", explanation: "Přijít — совершенный. Будущее = přijdu." },
+          { id: "egf6", sentence: "{___} se česky.", answer: "Naučím", acceptableAnswers: ["Naučím", "naučím"], hint: "naučit se, já", explanation: "Naučit se — совершенный. Будущее = naučím se." },
+          { id: "egf7", sentence: "{___} vařit večeři.", answer: "Budeš", acceptableAnswers: ["Budeš", "budeš"], hint: "vařit, ty", explanation: "Vařit — несовершенный. Будущее = budeš + vařit." },
+          { id: "egf8", sentence: "{___} to hned.", answer: "Udělám", acceptableAnswers: ["Udělám", "udělám"], hint: "udělat, já", explanation: "Udělat — совершенный. Будущее = udělám." },
+          { id: "egf9", sentence: "{___} ti zítra.", answer: "Zavolám", acceptableAnswers: ["Zavolám", "zavolám"], hint: "zavolat, já", explanation: "Zavolat — совершенный. Будущее = zavolám." },
+          { id: "egf10", sentence: "{___} se učit česky.", answer: "Budou", acceptableAnswers: ["Budou", "budou"], hint: "učit se, oni", explanation: "Učit se — несовершенный. Будущее = budou + se učit." }
+        ]
       }
     ]
   };

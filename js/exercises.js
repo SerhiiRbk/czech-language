@@ -71,7 +71,11 @@
       if (parts.length > 1) {
         html += escapeHtml(parts[1]);
       }
+      if (item.hint) {
+        html += ' <span class="exercise-hint">(' + escapeHtml(item.hint) + ')</span>';
+      }
       html += '</p>';
+      html += '<details class="exercise-hint-toggle"><summary>Подсказка</summary><p>' + escapeHtml(item.explanation) + '</p></details>';
       html += '<div class="exercise-feedback" style="display:none;"></div>';
       html += '</div>';
     }

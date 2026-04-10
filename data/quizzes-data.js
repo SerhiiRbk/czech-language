@@ -1235,6 +1235,74 @@
             explanation: "Spropitné — чаевые. Nechat spropitné — оставить чаевые."
           }
         ]
+      },
+      {
+        id: "quiz_grammar_conditional",
+        title: "Тест: Условное наклонение",
+        topic: "grammar",
+        questions: [
+          { id: "qgc1", text: "Как правильно: 'Я бы хотел кофе'?", options: ["Chtěl bych kávu.", "Chtěl jsem kávu.", "Budu chtít kávu.", "Chtěl budu kávu."], correctIndex: 0, explanation: "Условное наклонение: l-причастие + bych. Chtěl bych = я бы хотел." },
+          { id: "qgc2", text: "Выберите правильную форму: 'Если бы шёл дождь, мы бы остались дома.'", options: ["Kdyby pršelo, zůstali bychom doma.", "Když prší, zůstaneme doma.", "Kdyby prší, zůstali jsme doma.", "Jestli pršelo, zůstali bychom doma."], correctIndex: 0, explanation: "Kdyby + l-причастие в обеих частях. Kdyby pršelo, zůstali bychom doma." },
+          { id: "qgc3", text: "Какая форма условной частицы для 'vy'?", options: ["by", "bych", "byste", "bychom"], correctIndex: 2, explanation: "Формы: já-bych, ty-bys, on-by, my-bychom, vy-byste, oni-by." },
+          { id: "qgc4", text: "'Mohli byste mi pomoci?' — это:", options: ["вежливая просьба", "приказ", "прошедшее время", "будущее время"], correctIndex: 0, explanation: "Условное наклонение часто используется для вежливых просьб." },
+          { id: "qgc5", text: "Как сказать 'Если бы я знал, я бы пришёл'?", options: ["Kdybych věděl, přišel bych.", "Když vím, přijdu.", "Kdybych vím, přijdu bych.", "Jestli věděl, přišel jsem."], correctIndex: 0, explanation: "Kdybych věděl (если бы я знал) + přišel bych (я бы пришёл)." },
+          { id: "qgc6", text: "Как сказать 'Мы бы хотели забронировать столик'?", options: ["Chtěli bychom rezervovat stůl.", "Chtěli jsme rezervovat stůl.", "Budeme chtít rezervovat stůl.", "Chceme rezervovat stůl."], correctIndex: 0, explanation: "Chtěli bychom = мы бы хотели. Условное наклонение для вежливости." },
+          { id: "qgc7", text: "Какая форма условной частицы для 'já'?", options: ["bych", "bys", "by", "bychom"], correctIndex: 0, explanation: "Já → bych, ty → bys, on → by, my → bychom, vy → byste." },
+          { id: "qgc8", text: "'Rád bych zaplatil' означает:", options: ["Я бы хотел заплатить.", "Я заплатил.", "Я буду платить.", "Я плачу."], correctIndex: 0, explanation: "Rád bych + l-причастие = я бы хотел + действие." },
+          { id: "qgc9", text: "Как образуется kdyby для 'my'?", options: ["kdybychom", "kdybych", "kdybyste", "kdyby"], correctIndex: 0, explanation: "Kdy + bychom = kdybychom. Kdybychom měli čas, šli bychom." },
+          { id: "qgc10", text: "'Bylo by možné dostat slevu?' — это:", options: ["вежливый вопрос в условном наклонении", "вопрос в прошедшем времени", "вопрос в будущем времени", "приказ"], correctIndex: 0, explanation: "Bylo by možné = было бы возможно — вежливая форма вопроса." }
+        ]
+      },
+      {
+        id: "quiz_grammar_prepositions",
+        title: "Тест: Предлоги и падежи",
+        topic: "grammar",
+        questions: [
+          { id: "qgp1", text: "Какой предлог: 'Myslím ___ tebe'?", options: ["na", "o", "s", "z"], correctIndex: 0, explanation: "Myslet NA + akuzativ. Myslím na tebe = думаю о тебе." },
+          { id: "qgp2", text: "Какой падеж после 'v'?", options: ["akuzativ (направление) / lokál (место)", "genitiv", "dativ", "instrumentál"], correctIndex: 0, explanation: "V + akuzativ (куда): Jdu v kino. V + lokál (где): Jsem v kině." },
+          { id: "qgp3", text: "'Starám se ___ děti' — какой предлог?", options: ["o", "na", "s", "za"], correctIndex: 0, explanation: "Starat se O + akuzativ. Starám se o děti = забочусь о детях." },
+          { id: "qgp4", text: "'Pocházím ___ Ruska' — какой предлог?", options: ["z", "od", "s", "na"], correctIndex: 0, explanation: "Pocházet Z + genitiv. Pocházím z Ruska = я родом из России." },
+          { id: "qgp5", text: "'Souhlasím ___ vámi' — какой предлог?", options: ["s", "na", "o", "k"], correctIndex: 0, explanation: "Souhlasit S + instrumentál. Souhlasím s vámi = согласен с вами." },
+          { id: "qgp6", text: "'Těším se ___ dovolenou' — какой предлог?", options: ["na", "o", "s", "z"], correctIndex: 0, explanation: "Těšit se NA + akuzativ. Těším se na dovolenou = жду отпуск." },
+          { id: "qgp7", text: "'Bojím se ___ děti' — какой предлог?", options: ["o", "na", "z", "s"], correctIndex: 0, explanation: "Bát se O + akuzativ (бояться за). Bojím se o děti = боюсь за детей." },
+          { id: "qgp8", text: "Какой падеж после предлога 'do'?", options: ["genitiv", "akuzativ", "lokál", "dativ"], correctIndex: 0, explanation: "Do + genitiv. Jdu do obchodu (genitiv от obchod)." },
+          { id: "qgp9", text: "'Pomáhám mamince' — какой падеж?", options: ["dativ", "akuzativ", "genitiv", "instrumentál"], correctIndex: 0, explanation: "Pomáhat + dativ (без предлога). Mamince = dativ от maminka." },
+          { id: "qgp10", text: "'Zajímám se ___ historii' — какой предлог?", options: ["o", "na", "s", "za"], correctIndex: 0, explanation: "Zajímat se O + akuzativ. Zajímám se o historii = интересуюсь историей." }
+        ]
+      },
+      {
+        id: "quiz_grammar_word_order",
+        title: "Тест: Порядок слов",
+        topic: "grammar",
+        questions: [
+          { id: "qgw1", text: "Какое предложение правильное?", options: ["Včera jsem byl v Praze.", "Včera v Praze jsem byl.", "Jsem včera byl v Praze.", "Se jmenuji Pavel."], correctIndex: 0, explanation: "Энклитика jsem стоит на второй позиции: Včera jsem byl v Praze." },
+          { id: "qgw2", text: "Правильный порядок энклитик:", options: ["jsem se mu omluvil", "se jsem mu omluvil", "mu jsem se omluvil", "jsem mu se omluvil"], correctIndex: 0, explanation: "Порядок: 1) jsem, 2) se, 3) mu. Včera jsem se mu omluvil." },
+          { id: "qgw3", text: "'Jak ___ jmenujete?' — что пропущено?", options: ["se", "si", "jsem", "jste"], correctIndex: 0, explanation: "Jak se jmenujete? Se стоит на второй позиции после jak." },
+          { id: "qgw4", text: "Какое предложение НЕПРАВИЛЬНОЕ?", options: ["Se učím česky.", "Učím se česky.", "Česky se učím.", "Každý den se učím česky."], correctIndex: 0, explanation: "Se не может стоять на первом месте. Правильно: Učím se česky." },
+          { id: "qgw5", text: "'Koupil jsem si nový telefon' — jsem si стоит:", options: ["на второй позиции", "на первой позиции", "в конце", "перед подлежащим"], correctIndex: 0, explanation: "Энклитики jsem si стоят на второй позиции после koupil." },
+          { id: "qgw6", text: "Какой порядок энклитик правильный?", options: ["jsem se mu", "se jsem mu", "mu se jsem", "jsem mu se"], correctIndex: 0, explanation: "Порядок: 1) jsem, 2) se/si, 3) mi/ti/mu. Jsem se mu omluvil." },
+          { id: "qgw7", text: "'Proč jste se rozhodli?' — энклитики стоят:", options: ["после вопросительного слова", "перед вопросительным словом", "в конце", "на первом месте"], correctIndex: 0, explanation: "В вопросах: вопросительное слово → энклитики. Proč jste se..." },
+          { id: "qgw8", text: "Какое предложение правильное?", options: ["Ráno se sprchuju.", "Se ráno sprchuju.", "Ráno sprchuju se.", "Sprchuju ráno se."], correctIndex: 0, explanation: "Se на второй позиции: Ráno se sprchuju." },
+          { id: "qgw9", text: "'Kde jste byl včera?' — jste стоит:", options: ["сразу после kde", "в конце", "перед kde", "после byl"], correctIndex: 0, explanation: "Kde jste byl? Энклитика jste сразу после вопросительного слова." },
+          { id: "qgw10", text: "Какое предложение НЕПРАВИЛЬНОЕ?", options: ["Jsem se učil česky.", "Včera jsem se učil česky.", "Česky jsem se učil.", "Učil jsem se česky."], correctIndex: 0, explanation: "Jsem не может быть первым словом (кроме ответа 'Jsem student'). Правильно: Učil jsem se česky." }
+        ]
+      },
+      {
+        id: "quiz_grammar_future",
+        title: "Тест: Будущее время",
+        topic: "grammar",
+        questions: [
+          { id: "qgf1", text: "Как сказать 'Я напишу письмо'?", options: ["Napíšu dopis.", "Budu napsat dopis.", "Budu psát dopis.", "Napsal jsem dopis."], correctIndex: 0, explanation: "Napsat — совершенный глагол. Будущее = форма настоящего: napíšu." },
+          { id: "qgf2", text: "'Budu číst knihu' — это:", options: ["будущее несовершенного глагола", "будущее совершенного глагола", "прошедшее время", "условное наклонение"], correctIndex: 0, explanation: "Číst — несовершенный. Будущее = budu + инфинитив." },
+          { id: "qgf3", text: "Какое предложение НЕПРАВИЛЬНОЕ?", options: ["Budu koupit auto.", "Koupím auto.", "Budu kupovat auto.", "Koupil jsem auto."], correctIndex: 0, explanation: "Koupit — совершенный. Нельзя: budu koupit. Правильно: koupím." },
+          { id: "qgf4", text: "'Přijdu zítra' означает:", options: ["Я приду завтра.", "Я пришёл вчера.", "Я прихожу каждый день.", "Я бы пришёл."], correctIndex: 0, explanation: "Přijít — совершенный. Přijdu = будущее время = я приду." },
+          { id: "qgf5", text: "Как сказать 'Мы будем работать целый день'?", options: ["Budeme pracovat celý den.", "Pracujeme celý den.", "Budeme pracujeme celý den.", "Pracovali jsme celý den."], correctIndex: 0, explanation: "Pracovat — несовершенный. Будущее = budeme + pracovat." },
+          { id: "qgf6", text: "'Zaplatím' означает:", options: ["Я заплачу (будущее).", "Я плачу (настоящее).", "Я заплатил (прошедшее).", "Я бы заплатил."], correctIndex: 0, explanation: "Zaplatit — совершенный. Zaplatím = будущее = я заплачу." },
+          { id: "qgf7", text: "Как сказать 'Ты будешь читать'?", options: ["Budeš číst.", "Přečteš.", "Budeš přečíst.", "Čteš."], correctIndex: 0, explanation: "Číst — несовершенный. Будущее = budeš + číst." },
+          { id: "qgf8", text: "'Udělám to hned' — udělám это:", options: ["будущее совершенного глагола", "настоящее время", "прошедшее время", "условное наклонение"], correctIndex: 0, explanation: "Udělat — совершенный. Udělám = я сделаю (будущее)." },
+          { id: "qgf9", text: "Какое предложение НЕПРАВИЛЬНОЕ?", options: ["Budu přijít zítra.", "Přijdu zítra.", "Budu chodit do školy.", "Chodím do školy."], correctIndex: 0, explanation: "Přijít — совершенный. Нельзя: budu přijít. Правильно: přijdu." },
+          { id: "qgf10", text: "'Naučím se to' означает:", options: ["Я это выучу.", "Я это учу.", "Я это учил.", "Я бы это выучил."], correctIndex: 0, explanation: "Naučit se — совершенный. Naučím se = будущее = я выучу." }
+        ]
       }
     ]
   };

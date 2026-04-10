@@ -321,10 +321,11 @@ button.primary:hover, .btn.primary:hover {
 /* ===== Tabs ===== */
 .tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--spacing-xs);
   margin-bottom: var(--spacing-lg);
   border-bottom: 2px solid var(--color-border);
-  padding-bottom: 0;
+  padding-bottom: var(--spacing-xs);
 }
 
 .tabs button {
@@ -332,9 +333,11 @@ button.primary:hover, .btn.primary:hover {
   border-bottom: 2px solid transparent;
   border-radius: 0;
   margin-bottom: -2px;
-  padding: var(--spacing-sm) var(--spacing-md);
+  padding: var(--spacing-xs) var(--spacing-sm);
   background: none;
   font-weight: 500;
+  font-size: 0.85rem;
+  white-space: nowrap;
 }
 
 .tabs button.active {
@@ -944,4 +947,45 @@ details summary {
   .desc-category-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* ===== Exercise Hints ===== */
+.exercise-hint {
+  color: #6c757d;
+  font-size: 0.85em;
+  font-style: italic;
+  margin-left: 0.25rem;
+}
+
+.exercise-hint-toggle {
+  margin: 0.25rem 0 0.5rem 1.5rem;
+}
+
+.exercise-hint-toggle summary {
+  color: #6c757d;
+  font-size: 0.82rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.exercise-hint-toggle summary:hover {
+  color: #495057;
+}
+
+.exercise-hint-toggle p {
+  color: #6c757d;
+  font-size: 0.82rem;
+  font-style: italic;
+  margin: 0.2rem 0 0 0;
+}
+
+/* ===== Description Word Count ===== */
+.desc-word-count {
+  display: inline-block;
+  background: #e9ecef;
+  color: #495057;
+  font-size: 0.78rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  margin: 0.3rem 0 0.5rem 0;
 }
