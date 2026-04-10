@@ -1144,9 +1144,9 @@
         ]
       },
       {
-        id: "place_time_indicators",
-        title: "Указатели места и времени",
-        description: "Наречия места и времени — важная часть повседневной речи. Многие из них образуют пары (здесь/там, сюда/туда).",
+        id: "place_time",
+        title: "Место, время, дни и даты",
+        description: "Наречия места и времени, время суток, дни недели, месяцы, даты и временные промежутки — всё для ориентации в пространстве и времени.",
         sections: [
           {
             subtitle: "Место: где? куда? откуда?",
@@ -1155,60 +1155,189 @@
               { czech: "tady/zde — здесь", russian: "Jsem tady. — Я здесь." },
               { czech: "tam — там", russian: "Bydlí tam. — Он живёт там." },
               { czech: "sem — сюда", russian: "Pojď sem! — Иди сюда!" },
-              { czech: "tam — туда", russian: "Jdi tam. — Иди туда." },
               { czech: "odsud/odtud — отсюда/оттуда", russian: "Jdu odsud. — Ухожу отсюда." },
               { czech: "daleko — далеко", russian: "Je to daleko? — Это далеко?" },
               { czech: "blízko — близко", russian: "Škola je blízko. — Школа близко." },
-              { czech: "nahoře — наверху", russian: "Byt je nahoře. — Квартира наверху." },
-              { czech: "dole — внизу", russian: "Obchod je dole. — Магазин внизу." },
-              { czech: "vysoko — высоко", russian: "Letadlo letí vysoko. — Самолёт летит высоко." },
-              { czech: "nízko — низко", russian: "Slunce je nízko. — Солнце низко." },
+              { czech: "nahoře — наверху / dole — внизу", russian: "Byt je nahoře. — Квартира наверху." },
+              { czech: "vysoko — высоко / nízko — низко", russian: "Letadlo letí vysoko. — Самолёт летит высоко." },
               { czech: "hluboko — глубоко", russian: "Studna je hluboko. — Колодец глубокий." },
-              { czech: "vpředu — впереди", russian: "Auto je vpředu. — Машина впереди." },
-              { czech: "vzadu — сзади", russian: "Zahrada je vzadu. — Сад сзади." },
-              { czech: "vlevo/nalevo — слева/налево", russian: "Odbočte vlevo. — Поверните налево." },
-              { czech: "vpravo/napravo — справа/направо", russian: "Pošta je vpravo. — Почта справа." },
-              { czech: "venku — снаружи, на улице", russian: "Děti jsou venku. — Дети на улице." },
-              { czech: "uvnitř/vevnitř — внутри", russian: "Klíče jsou uvnitř. — Ключи внутри." },
-              { czech: "všude — везде", russian: "Všude je sníh. — Везде снег." },
-              { czech: "nikde — нигде", russian: "Nikde ho nevidím. — Нигде его не вижу." }
+              { czech: "vpředu — впереди / vzadu — сзади", russian: "Auto je vpředu. — Машина впереди." },
+              { czech: "vlevo — слева / vpravo — справа", russian: "Pošta je vpravo. — Почта справа." },
+              { czech: "venku — снаружи / uvnitř — внутри", russian: "Děti jsou venku. — Дети на улице." },
+              { czech: "všude — везде / nikde — нигде", russian: "Nikde ho nevidím. — Нигде его не вижу." }
             ]
           },
           {
-            subtitle: "Время: когда?",
+            subtitle: "Указательные слова: этот, тот, вон тот",
+            explanation: "ten/ta/to — тот/та/то (или этот/эта/это). tenhle/tahle/tohle — вот этот/эта/это (ближе). tamten/tamta/tamto — вон тот/та/то (дальше). Склоняются по падежам.",
+            examples: [
+              { czech: "ten — тот, этот (м.р.)", russian: "Ten dům je starý. — Тот дом старый." },
+              { czech: "ta — та, эта (ж.р.)", russian: "Ta žena je moje sestra. — Та женщина — моя сестра." },
+              { czech: "to — то, это (ср.р.)", russian: "To je moje auto. — Это моя машина." },
+              { czech: "ti/ty/ta — те, эти (мн.ч.)", russian: "Ti lidé jsou turisté. — Те люди — туристы." },
+              { czech: "tenhle/tahle/tohle — вот этот/эта/это", russian: "Tenhle dům je nový. — Вот этот дом новый." },
+              { czech: "tamten/tamta/tamto — вон тот/та/то", russian: "Tamten obchod je levnější. — Вон тот магазин дешевле." },
+              { czech: "tady ten — вот этот (с указанием)", russian: "Chci tady ten svetr. — Хочу вот этот свитер." },
+              { czech: "tam ten — вон тот (с указанием)", russian: "Vidíš tam ten dům? — Видишь вон тот дом?" }
+            ]
+          },
+          {
+            subtitle: "Пространственные предлоги и наречия: над, под, за, перед",
+            explanation: "nad (над) + instrumentál, pod (под) + instrumentál, za (за) + instrumentál (где?) / akuzativ (куда?), před (перед) + instrumentál, vedle (рядом), mezi (между). Наречия: shora/svrchu (сверху), zdola/zespodu (снизу), zepředu (спереди), zezadu (сзади), zboku/ze strany (сбоку).",
+            examples: [
+              { czech: "nad — над", russian: "Lampa visí nad stolem. — Лампа висит над столом." },
+              { czech: "pod — под", russian: "Kočka je pod stolem. — Кошка под столом." },
+              { czech: "za — за (позади)", russian: "Za domem je zahrada. — За домом сад." },
+              { czech: "před — перед", russian: "Před školou čekám na autobus. — Перед школой жду автобус." },
+              { czech: "vedle — рядом", russian: "Sedím vedle kamaráda. — Сижу рядом с другом." },
+              { czech: "mezi — между", russian: "Park je mezi domy. — Парк между домами." },
+              { czech: "svrchu/shora — сверху", russian: "Slyším hluk shora. — Слышу шум сверху." },
+              { czech: "zdola/zespodu — снизу", russian: "Zdola je slyšet hudbu. — Снизу слышна музыка." },
+              { czech: "zepředu — спереди", russian: "Zepředu vypadá dům hezky. — Спереди дом выглядит красиво." },
+              { czech: "zezadu — сзади", russian: "Zezadu je vchod do zahrady. — Сзади вход в сад." },
+              { czech: "zboku/ze strany — сбоку", russian: "Zboku je malé okno. — Сбоку маленькое окно." }
+            ]
+          },
+          {
+            subtitle: "Наречия времени: когда?",
             explanation: "Наречия времени помогают ориентироваться в прошлом, настоящем и будущем.",
             examples: [
               { czech: "teď/nyní — сейчас", russian: "Teď pracuji. — Сейчас работаю." },
-              { czech: "dnes — сегодня", russian: "Dnes je pondělí. — Сегодня понедельник." },
-              { czech: "zítra — завтра", russian: "Zítra půjdu k lékaři. — Завтра пойду к врачу." },
-              { czech: "včera — вчера", russian: "Včera pršelo. — Вчера шёл дождь." },
-              { czech: "pozítří — послезавтра", russian: "Pozítří jedu do Brna. — Послезавтра еду в Брно." },
-              { czech: "předevčírem — позавчера", russian: "Předevčírem jsem byl nemocný. — Позавчера я болел." },
-              { czech: "brzy/brzo — скоро", russian: "Brzy přijde. — Скоро придёт." },
-              { czech: "pozdě — поздно", russian: "Je pozdě. — Поздно." },
-              { czech: "brzy/časně — рано", russian: "Vstávám brzy. — Встаю рано." },
-              { czech: "dávno — давно", russian: "To bylo dávno. — Это было давно." },
-              { czech: "nedávno — недавно", russian: "Nedávno jsem se přestěhoval. — Недавно переехал." },
-              { czech: "vždy/vždycky — всегда", russian: "Vždy chodím pěšky. — Всегда хожу пешком." },
-              { czech: "nikdy — никогда", russian: "Nikdy jsem tam nebyl. — Никогда там не был." },
-              { czech: "někdy — иногда", russian: "Někdy chodím do kina. — Иногда хожу в кино." },
-              { czech: "často — часто", russian: "Často čtu knihy. — Часто читаю книги." },
-              { czech: "zřídka — редко", russian: "Zřídka jím maso. — Редко ем мясо." },
-              { czech: "hned — сразу", russian: "Přijdu hned. — Приду сразу." },
-              { czech: "potom/pak — потом", russian: "Potom půjdeme domů. — Потом пойдём домой." },
-              { czech: "předtím — до этого, раньше", russian: "Předtím jsem bydlel jinde. — До этого жил в другом месте." },
-              { czech: "zatím — пока, тем временем", russian: "Zatím se nic nestalo. — Пока ничего не случилось." }
+              { czech: "dnes — сегодня / zítra — завтра / včera — вчера", russian: "Dnes je pondělí. — Сегодня понедельник." },
+              { czech: "pozítří — послезавтра / předevčírem — позавчера", russian: "Pozítří jedu do Brna. — Послезавтра еду в Брно." },
+              { czech: "brzy — скоро / pozdě — поздно", russian: "Brzy přijde. — Скоро придёт." },
+              { czech: "dávno — давно / nedávno — недавно", russian: "To bylo dávno. — Это было давно." },
+              { czech: "vždy/vždycky — всегда / nikdy — никогда", russian: "Nikdy jsem tam nebyl. — Никогда там не был." },
+              { czech: "někdy — иногда / často — часто / zřídka — редко", russian: "Často čtu knihy. — Часто читаю книги." },
+              { czech: "hned — сразу / potom/pak — потом", russian: "Přijdu hned. — Приду сразу." },
+              { czech: "předtím — до этого / zatím — пока", russian: "Zatím se nic nestalo. — Пока ничего не случилось." }
+            ]
+          },
+          {
+            subtitle: "Время суток",
+            explanation: "ráno (утро), dopoledne (до полудня), poledne (полдень), odpoledne (после полудня), večer (вечер), noc (ночь), půlnoc (полночь), úsvit/svítání (рассвет), soumrak (сумерки), západ slunce (закат), východ slunce (восход).",
+            examples: [
+              { czech: "ráno — утро", russian: "Ráno vstávám v šest. — Утром встаю в шесть." },
+              { czech: "dopoledne — до полудня", russian: "Dopoledne pracuji. — До обеда работаю." },
+              { czech: "poledne — полдень", russian: "V poledne jdu na oběd. — В полдень иду на обед." },
+              { czech: "odpoledne — после полудня", russian: "Odpoledne mám volno. — После обеда у меня свободно." },
+              { czech: "večer — вечер", russian: "Večer se dívám na televizi. — Вечером смотрю телевизор." },
+              { czech: "noc — ночь", russian: "V noci je ticho. — Ночью тихо." },
+              { czech: "půlnoc — полночь", russian: "Je půlnoc. — Полночь." },
+              { czech: "úsvit/svítání — рассвет", russian: "Vstali jsme za úsvitu. — Мы встали на рассвете." },
+              { czech: "soumrak — сумерки", russian: "Za soumraku je krásně. — В сумерках красиво." },
+              { czech: "západ slunce — закат", russian: "Západ slunce je v osm. — Закат в восемь." },
+              { czech: "východ slunce — восход", russian: "Východ slunce je v pět ráno. — Восход в пять утра." }
+            ]
+          },
+          {
+            subtitle: "Который час? (точное время)",
+            explanation: "Kolik je hodin? Формальный способ: číslo + hodin. Разговорный: půl (половина), čtvrt (четверть), tři čtvrtě (без четверти). Для минут: osm hodin dvacet pět minut (8:25).",
+            examples: [
+              { czech: "Je jedna hodina. (1:00)", russian: "Час." },
+              { czech: "Jsou tři hodiny. (3:00)", russian: "Три часа." },
+              { czech: "Je osm hodin dvacet pět minut. (8:25)", russian: "Восемь часов двадцать пять минут." },
+              { czech: "Je čtvrt na pět. (16:15 / 4:15)", russian: "Четверть пятого." },
+              { czech: "Je půl sedmé. (18:30 / 6:30)", russian: "Половина седьмого." },
+              { czech: "Je tři čtvrtě na jedenáct. (22:45 / 10:45)", russian: "Без четверти одиннадцать." },
+              { czech: "Je za pět minut půlnoc. (23:55)", russian: "Без пяти минут полночь." },
+              { czech: "Je pět minut po půlnoci. (0:05)", russian: "Пять минут после полуночи." }
+            ]
+          },
+          {
+            subtitle: "Временные промежутки: от... до...",
+            explanation: "Od + genitiv ... do + genitiv — с/от ... до. Od rána do večera — с утра до вечера. Od pondělí do pátku — с понедельника по пятницу. Začínaje + instrumentál — начиная с.",
+            examples: [
+              { czech: "od rána do večera", russian: "с утра до вечера" },
+              { czech: "od oběda do večera", russian: "с обеда до вечера" },
+              { czech: "od západu do východu slunce", russian: "от заката до рассвета" },
+              { czech: "od pondělí do pátku", russian: "с понедельника по пятницу" },
+              { czech: "od prvního do patnáctého března", russian: "с первого по пятнадцатое марта" },
+              { czech: "od osmi do pěti hodin", russian: "с восьми до пяти часов" },
+              { czech: "začínaje zítřkem", russian: "начиная с завтрашнего дня" },
+              { czech: "od příštího týdne", russian: "с следующей недели" }
+            ]
+          },
+          {
+            subtitle: "Дни недели",
+            explanation: "pondělí (понедельник), úterý (вторник), středa (среда), čtvrtek (четверг), pátek (пятница), sobota (суббота), neděle (воскресенье). С предлогом v/ve + akuzativ.",
+            examples: [
+              { czech: "V pondělí jdu do práce.", russian: "В понедельник иду на работу." },
+              { czech: "V úterý mám kurz češtiny.", russian: "Во вторник у меня курс чешского." },
+              { czech: "Ve středu jdeme do kina.", russian: "В среду идём в кино." },
+              { czech: "Ve čtvrtek mám schůzku.", russian: "В четверг у меня встреча." },
+              { czech: "V pátek jedeme na výlet.", russian: "В пятницу едем на экскурсию." },
+              { czech: "V sobotu odpočívám.", russian: "В субботу отдыхаю." },
+              { czech: "V neděli navštívím rodiče.", russian: "В воскресенье навещу родителей." }
+            ]
+          },
+          {
+            subtitle: "Месяцы",
+            explanation: "leden (январь), únor (февраль), březen (март), duben (апрель), květen (май), červen (июнь), červenec (июль), srpen (август), září (сентябрь), říjen (октябрь), listopad (ноябрь), prosinec (декабрь). С предлогом v + lokál.",
+            examples: [
+              { czech: "V lednu je zima.", russian: "В январе холодно." },
+              { czech: "V březnu začíná jaro.", russian: "В марте начинается весна." },
+              { czech: "V květnu kvetou stromy.", russian: "В мае цветут деревья." },
+              { czech: "V červenci jedu na dovolenou.", russian: "В июле еду в отпуск." },
+              { czech: "V září začíná škola.", russian: "В сентябре начинается школа." },
+              { czech: "V prosinci slavíme Vánoce.", russian: "В декабре празднуем Рождество." }
+            ]
+          },
+          {
+            subtitle: "Времена года",
+            explanation: "jaro — весна (na jaře), léto — лето (v létě), podzim — осень (na podzim), zima — зима (v zimě). Предлоги различаются!",
+            examples: [
+              { czech: "Na jaře kvetou květiny.", russian: "Весной цветут цветы." },
+              { czech: "V létě jezdíme k moři.", russian: "Летом ездим к морю." },
+              { czech: "Na podzim padá listí.", russian: "Осенью падают листья." },
+              { czech: "V zimě sněží.", russian: "Зимой идёт снег." }
             ]
           }
         ]
       },
       {
-        id: "ordinal_numbers",
-        title: "Порядковые числительные",
-        description: "Порядковые числительные в чешском языке склоняются как прилагательные (tvrdý или jarní vzor). Используются для обозначения порядка, дат, этажей, номеров.",
+        id: "numbers",
+        title: "Числительные (количественные и порядковые)",
+        description: "Количественные числительные (один, два, три...) и порядковые числительные (первый, второй, третий...) — основа для выражения количества, дат, времени и адресов.",
         sections: [
           {
-            subtitle: "Основные порядковые числительные",
+            subtitle: "Количественные: числа 0-20",
+            explanation: "nula (0), jeden/jedna/jedno (1), dva/dvě (2), tři (3), čtyři (4), pět (5), šest (6), sedm (7), osm (8), devět (9), deset (10), jedenáct (11), dvanáct (12), třináct (13), čtrnáct (14), patnáct (15), šestnáct (16), sedmnáct (17), osmnáct (18), devatenáct (19), dvacet (20).",
+            examples: [
+              { czech: "Mám jednoho bratra a dvě sestry.", russian: "У меня один брат и две сестры." },
+              { czech: "Jsou tři hodiny.", russian: "Три часа." },
+              { czech: "Koupil jsem pět jablek.", russian: "Купил пять яблок." },
+              { czech: "Je mi dvacet let.", russian: "Мне двадцать лет." },
+              { czech: "V třídě je patnáct studentů.", russian: "В классе пятнадцать студентов." },
+              { czech: "Čekám deset minut.", russian: "Жду десять минут." }
+            ]
+          },
+          {
+            subtitle: "Количественные: десятки, сотни, тысячи",
+            explanation: "třicet (30), čtyřicet (40), padesát (50), šedesát (60), sedmdesát (70), osmdesát (80), devadesát (90), sto (100), dvě stě (200), tři sta (300), čtyři sta (400), pět set (500), tisíc (1000).",
+            examples: [
+              { czech: "Stojí to třicet korun.", russian: "Это стоит тридцать крон." },
+              { czech: "Bydlím tady padesát let.", russian: "Живу здесь пятьдесят лет." },
+              { czech: "Má sto korun.", russian: "У него сто крон." },
+              { czech: "Kniha stojí dvě stě padesát korun.", russian: "Книга стоит двести пятьдесят крон." },
+              { czech: "V městě žije pět set tisíc lidí.", russian: "В городе живёт пятьсот тысяч человек." },
+              { czech: "Do Brna je dvě stě kilometrů.", russian: "До Брно двести километров." }
+            ]
+          },
+          {
+            subtitle: "Количественные + существительные",
+            explanation: "1: nominativ ед.ч. (jeden student). 2-4: nominativ мн.ч. (dva studenti, tři ženy). 5+: genitiv мн.ч. (pět studentů, deset žen). Это ключевое правило чешской грамматики.",
+            examples: [
+              { czech: "jeden student, jedna žena, jedno dítě", russian: "один студент, одна женщина, одно дитя" },
+              { czech: "dva studenti, dvě ženy, dvě města", russian: "два студента, две женщины, два города" },
+              { czech: "tři bratři, čtyři sestry", russian: "три брата, четыре сестры" },
+              { czech: "pět studentů, šest žen, sedm dětí", russian: "пять студентов, шесть женщин, семь детей" },
+              { czech: "deset lidí, dvacet korun", russian: "десять человек, двадцать крон" },
+              { czech: "Mám dva bratry a pět sester.", russian: "У меня два брата и пять сестёр." }
+            ]
+          },
+          {
+            subtitle: "Порядковые: 1-й — 10-й",
             explanation: "1-й — první (jarní vzor), 2-й — druhý (tvrdý vzor), 3-й — třetí (jarní vzor). Остальные по tvrdý vzor: čtvrtý, pátý, šestý, sedmý, osmý, devátý, desátý.",
             examples: [
               { czech: "první — первый", russian: "První lekce je lehká. — Первый урок лёгкий." },
@@ -1346,6 +1475,40 @@
               { czech: "Stojí za domem. (instrumentál — где?)", russian: "Стоит за домом." },
               { czech: "Přijdu v pondělí. (akuzativ — когда?)", russian: "Приду в понедельник." },
               { czech: "Bydlím v Praze. (lokál — где?)", russian: "Живу в Праге." }
+            ]
+          },
+          {
+            subtitle: "Транспорт: v, na или instrumentál?",
+            explanation: "Для транспорта в чешском языке есть три способа: 1) instrumentál без предлога (jet vlakem — ехать поездом), 2) v + lokál (sedím v autobuse — сижу в автобусе, внутри), 3) na + lokál (jedu na kole — еду на велосипеде, верхом). Выбор зависит от того, находитесь ли вы внутри или на поверхности.",
+            examples: [
+              { czech: "Jedu autem. (instrumentál)", russian: "Еду на машине. (средство передвижения)" },
+              { czech: "Jedu vlakem do Brna. (instrumentál)", russian: "Еду поездом в Брно." },
+              { czech: "Jedu autobusem. (instrumentál)", russian: "Еду на автобусе." },
+              { czech: "Letím letadlem. (instrumentál)", russian: "Лечу самолётом." },
+              { czech: "Sedím v autě. (v + lokál — внутри)", russian: "Сижу в машине." },
+              { czech: "Sedím v autobuse. (v + lokál — внутри)", russian: "Сижу в автобусе." },
+              { czech: "Sedím v letadle. (v + lokál — внутри)", russian: "Сижу в самолёте." },
+              { czech: "Jedu na kole. (na + lokál — верхом)", russian: "Еду на велосипеде." },
+              { czech: "Jedu na motorce. (na + lokál — верхом)", russian: "Еду на мотоцикле." },
+              { czech: "Jdu pěšky. (наречие)", russian: "Иду пешком." }
+            ]
+          },
+          {
+            subtitle: "Места: v/ve или na? do или na?",
+            explanation: "Общее правило: v/ve (в) — для закрытых помещений и городов. na (на) — для открытых мест, учреждений, мероприятий. do (в, направление) — куда? + genitiv. Но есть исключения, которые нужно запомнить.",
+            examples: [
+              { czech: "Jdu do školy. / Jsem ve škole.", russian: "Иду в школу. / Я в школе. (закрытое помещение → v)" },
+              { czech: "Jdu na poštu. / Jsem na poště.", russian: "Иду на почту. / Я на почте. (учреждение → na)" },
+              { czech: "Jdu do práce. / Jsem v práci.", russian: "Иду на работу. / Я на работе. (do práce, но v práci)" },
+              { czech: "Jdu na nádraží. / Jsem na nádraží.", russian: "Иду на вокзал. / Я на вокзале. (na)" },
+              { czech: "Jdu do kina. / Jsem v kině.", russian: "Иду в кино. / Я в кино. (закрытое → v)" },
+              { czech: "Jdu na koncert. / Jsem na koncertě.", russian: "Иду на концерт. / Я на концерте. (мероприятие → na)" },
+              { czech: "Jdu do nemocnice. / Jsem v nemocnici.", russian: "Иду в больницу. / Я в больнице. (закрытое → v)" },
+              { czech: "Jdu na úřad. / Jsem na úřadě.", russian: "Иду в учреждение. / Я в учреждении. (учреждение → na)" },
+              { czech: "Jedu do Prahy. / Jsem v Praze.", russian: "Еду в Прагу. / Я в Праге. (город → do/v)" },
+              { czech: "Jedu na Moravu. / Jsem na Moravě.", russian: "Еду в Моравию. / Я в Моравии. (регион → na)" },
+              { czech: "Jdu na zahradu. / Jsem na zahradě.", russian: "Иду в сад. / Я в саду. (открытое место → na)" },
+              { czech: "Jdu do obchodu. / Jsem v obchodě.", russian: "Иду в магазин. / Я в магазине. (закрытое → v)" }
             ]
           }
         ]
@@ -1519,107 +1682,6 @@
               { czech: "Mluvím s tím mužem. Mluvím s tou ženou.", russian: "Разговариваю с тем мужчиной. Разговариваю с той женщиной." },
               { czech: "Ti lidé jsou hodní. Ty knihy jsou zajímavé.", russian: "Те люди добрые. Те книги интересные." },
               { czech: "Znám těch pět studentů.", russian: "Знаю тех пять студентов." }
-            ]
-          }
-        ]
-      },
-      {
-        id: "cardinal_numbers",
-        title: "Количественные числительные",
-        description: "Числительные 1-1000 и правила их использования с существительными.",
-        sections: [
-          {
-            subtitle: "Числа 0-20",
-            explanation: "nula (0), jeden/jedna/jedno (1), dva/dvě (2), tři (3), čtyři (4), pět (5), šest (6), sedm (7), osm (8), devět (9), deset (10), jedenáct (11), dvanáct (12), třináct (13), čtrnáct (14), patnáct (15), šestnáct (16), sedmnáct (17), osmnáct (18), devatenáct (19), dvacet (20).",
-            examples: [
-              { czech: "Mám jednoho bratra a dvě sestry.", russian: "У меня один брат и две сестры." },
-              { czech: "Jsou tři hodiny.", russian: "Три часа." },
-              { czech: "Koupil jsem pět jablek.", russian: "Купил пять яблок." },
-              { czech: "Je mi dvacet let.", russian: "Мне двадцать лет." },
-              { czech: "V třídě je patnáct studentů.", russian: "В классе пятнадцать студентов." },
-              { czech: "Čekám deset minut.", russian: "Жду десять минут." }
-            ]
-          },
-          {
-            subtitle: "Десятки и сотни",
-            explanation: "třicet (30), čtyřicet (40), padesát (50), šedesát (60), sedmdesát (70), osmdesát (80), devadesát (90), sto (100), dvě stě (200), tři sta (300), čtyři sta (400), pět set (500), tisíc (1000).",
-            examples: [
-              { czech: "Stojí to třicet korun.", russian: "Это стоит тридцать крон." },
-              { czech: "Bydlím tady padesát let.", russian: "Живу здесь пятьдесят лет." },
-              { czech: "Má sto korun.", russian: "У него сто крон." },
-              { czech: "Kniha stojí dvě stě padesát korun.", russian: "Книга стоит двести пятьдесят крон." },
-              { czech: "V městě žije pět set tisíc lidí.", russian: "В городе живёт пятьсот тысяч человек." },
-              { czech: "Do Brna je dvě stě kilometrů.", russian: "До Брно двести километров." }
-            ]
-          },
-          {
-            subtitle: "Числительные + существительные",
-            explanation: "1: nominativ ед.ч. (jeden student). 2-4: nominativ мн.ч. (dva studenti, tři ženy). 5+: genitiv мн.ч. (pět studentů, deset žen). Это ключевое правило чешской грамматики.",
-            examples: [
-              { czech: "jeden student, jedna žena, jedno dítě", russian: "один студент, одна женщина, одно дитя" },
-              { czech: "dva studenti, dvě ženy, dvě města", russian: "два студента, две женщины, два города" },
-              { czech: "tři bratři, čtyři sestry", russian: "три брата, четыре сестры" },
-              { czech: "pět studentů, šest žen, sedm dětí", russian: "пять студентов, шесть женщин, семь детей" },
-              { czech: "deset lidí, dvacet korun", russian: "десять человек, двадцать крон" },
-              { czech: "Mám dva bratry a pět sester.", russian: "У меня два брата и пять сестёр." }
-            ]
-          }
-        ]
-      },
-      {
-        id: "time_dates",
-        title: "Время, дни, месяцы и даты",
-        description: "Выражение времени, дней недели, месяцев и дат — необходимый навык для повседневной жизни.",
-        sections: [
-          {
-            subtitle: "Который час?",
-            explanation: "Kolik je hodin? Je jedna hodina. Jsou dvě hodiny. Je pět hodin. V kolik? V jednu. Ve dvě. V pět. Půl + genitiv: půl páté (4:30). Čtvrt na + akuzativ: čtvrt na pět (4:15). Tři čtvrtě na + akuzativ: tři čtvrtě na pět (4:45).",
-            examples: [
-              { czech: "Kolik je hodin? — Je jedna hodina.", russian: "Который час? — Час." },
-              { czech: "Jsou tři hodiny.", russian: "Три часа." },
-              { czech: "Je pět hodin.", russian: "Пять часов." },
-              { czech: "Přijdu v jednu.", russian: "Приду в час." },
-              { czech: "Schůzka je ve dvě.", russian: "Встреча в два." },
-              { czech: "Je půl páté. (4:30)", russian: "Половина пятого. (4:30)" },
-              { czech: "Je čtvrt na pět. (4:15)", russian: "Четверть пятого. (4:15)" },
-              { czech: "Je tři čtvrtě na pět. (4:45)", russian: "Без четверти пять. (4:45)" }
-            ]
-          },
-          {
-            subtitle: "Дни недели",
-            explanation: "pondělí (понедельник), úterý (вторник), středa (среда), čtvrtek (четверг), pátek (пятница), sobota (суббота), neděle (воскресенье). С предлогом v/ve + akuzativ.",
-            examples: [
-              { czech: "V pondělí jdu do práce.", russian: "В понедельник иду на работу." },
-              { czech: "V úterý mám kurz češtiny.", russian: "Во вторник у меня курс чешского." },
-              { czech: "Ve středu jdeme do kina.", russian: "В среду идём в кино." },
-              { czech: "Ve čtvrtek mám schůzku.", russian: "В четверг у меня встреча." },
-              { czech: "V pátek jedeme na výlet.", russian: "В пятницу едем на экскурсию." },
-              { czech: "V sobotu odpočívám.", russian: "В субботу отдыхаю." },
-              { czech: "V neděli navštívím rodiče.", russian: "В воскресенье навещу родителей." }
-            ]
-          },
-          {
-            subtitle: "Месяцы",
-            explanation: "leden (январь), únor (февраль), březen (март), duben (апрель), květen (май), červen (июнь), červenec (июль), srpen (август), září (сентябрь), říjen (октябрь), listopad (ноябрь), prosinec (декабрь). С предлогом v + lokál.",
-            examples: [
-              { czech: "V lednu je zima.", russian: "В январе холодно." },
-              { czech: "V březnu začíná jaro.", russian: "В марте начинается весна." },
-              { czech: "V květnu kvetou stromy.", russian: "В мае цветут деревья." },
-              { czech: "V červenci jedu na dovolenou.", russian: "В июле еду в отпуск." },
-              { czech: "V září začíná škola.", russian: "В сентябре начинается школа." },
-              { czech: "V prosinci slavíme Vánoce.", russian: "В декабре празднуем Рождество." }
-            ]
-          },
-          {
-            subtitle: "Времена года",
-            explanation: "jaro — весна (na jaře), léto — лето (v létě), podzim — осень (na podzim), zima — зима (v zimě). Предлоги различаются!",
-            examples: [
-              { czech: "Na jaře kvetou květiny.", russian: "Весной цветут цветы." },
-              { czech: "V létě jezdíme k moři.", russian: "Летом ездим к морю." },
-              { czech: "Na podzim padá listí.", russian: "Осенью падают листья." },
-              { czech: "V zimě sněží.", russian: "Зимой идёт снег." },
-              { czech: "Mám nejraději léto.", russian: "Больше всего люблю лето." },
-              { czech: "Na jaře je hezky.", russian: "Весной красиво." }
             ]
           }
         ]
