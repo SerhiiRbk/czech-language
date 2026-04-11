@@ -11,7 +11,8 @@
     { href: 'descriptions.html', label: 'Описания' },
     { href: 'flashcards.html', label: 'Карточки' },
     { href: 'quiz.html', label: 'Тесты' },
-    { href: 'exercises.html', label: 'Упражнения' }
+    { href: 'exercises.html', label: 'Упражнения' },
+    { href: 'interactive.html', label: 'Интерактив' }
   ];
 
   function renderNav(currentPage) {

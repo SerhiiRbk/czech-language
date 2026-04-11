@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интерактив — Чешский A2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav id="main-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Интерактивные упражнения</h1>
+    <p>Игры и упражнения для запоминания грамматики. Перетаскивайте элементы для составления правильных форм.</p>
+
+    <div class="interactive-games">
+      <div class="game-card active" data-game="endings">
+        <h3>Окончания существительных</h3>
+        <p>Подберите правильное окончание к слову в указанном падеже</p>
+      </div>
+      <div class="game-card" data-game="adjectives">
+        <h3>Окончания прилагательных</h3>
+        <p>Подберите окончание прилагательного по падежу и роду</p>
+      </div>
+      <div class="game-card" data-game="verbforms">
+        <h3>Подбери форму глагола</h3>
+        <p>Выберите правильную форму глагола по времени и лицу</p>
+      </div>
+      <div class="game-card" data-game="verbspeed">
+        <h3>Спряжение на скорость</h3>
+        <p>Впишите все 6 форм глагола в настоящем времени</p>
+      </div>
+      <div class="game-card" data-game="aspect">
+        <h3>Совершенный или несовершенный?</h3>
+        <p>Выберите правильный вид глагола в контексте</p>
+      </div>
+      <div class="game-card" data-game="wordorder">
+        <h3>Собери предложение</h3>
+        <p>Расставьте слова в правильном порядке</p>
+      </div>
+    </div>
+
+    <div id="game-container"></div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2024 Подготовка к экзамену A2</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="data/grammar-data.js"></script>
+  <script src="data/interactive-words.js"></script>
+  <script src="js/interactive.js"></script>
+  <script src="js/interactive-verbs.js"></script>
+  <script>
+    renderNav('interactive.html');
+    startEndingsGame('game-container');
+
+    var GAME_MAP = {
+      endings: startEndingsGame,
+      adjectives: startAdjectiveGame,
+      verbforms: startVerbFormsGame,
+      verbspeed: startVerbSpeedGame,
+      aspect: startAspectGame,
+      wordorder: startWordOrderGame
+    };
+
+    var cards = document.querySelectorAll('.game-card');
+    for (var i = 0; i < cards.length; i++) {
+      cards[i].addEventListener('click', function () {
+        for (var j = 0; j < cards.length; j++) cards[j].classList.remove('active');
+        this.classList.add('active');
+        var game = this.getAttribute('data-game');
+        if (GAME_MAP[game]) GAME_MAP[game]('game-container');
+      });
+    }
+  </script>
+</body>
+</html>

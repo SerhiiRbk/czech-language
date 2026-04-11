@@ -48,10 +48,10 @@ describe('renderNav', () => {
     expect(hamburger.querySelectorAll('span').length).toBe(3);
   });
 
-  it('should render all 10 navigation links', () => {
+  it('should render all 11 navigation links', () => {
     window.renderNav('index.html');
     const links = document.querySelectorAll('.nav-links a');
-    expect(links.length).toBe(10);
+    expect(links.length).toBe(11);
   });
 
   it('should render links to all pages', () => {
@@ -76,7 +76,7 @@ describe('renderNav', () => {
     const labels = Array.from(links).map(a => a.textContent);
     expect(labels).toEqual([
       'Главная', 'Программа', 'Грамматика', 'Словарь',
-      'Диалоги', 'Фразы', 'Описания', 'Карточки', 'Тесты', 'Упражнения'
+      'Диалоги', 'Фразы', 'Описания', 'Карточки', 'Тесты', 'Упражнения', 'Интерактив'
     ]);
   });
 

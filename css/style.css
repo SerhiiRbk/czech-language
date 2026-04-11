@@ -989,3 +989,199 @@ details summary {
   border-radius: 4px;
   margin: 0.3rem 0 0.5rem 0;
 }
+
+/* ===== Interactive Games ===== */
+.interactive-games {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.game-card {
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  max-width: 300px;
+}
+
+.game-card:hover { border-color: #adb5bd; }
+.game-card.active { border-color: var(--color-primary, #2563eb); background: #eff6ff; }
+.game-card h3 { margin: 0 0 0.3rem 0; font-size: 1rem; }
+.game-card p { margin: 0; font-size: 0.85rem; color: #6c757d; }
+
+/* Endings Game */
+.endings-game { max-width: 600px; }
+
+.game-progress {
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.game-question {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.game-case {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-primary, #2563eb);
+  margin-bottom: 0.15rem;
+}
+
+.game-case-ru {
+  font-size: 0.82rem;
+  color: #6c757d;
+  margin-bottom: 0.75rem;
+}
+
+.game-word-info {
+  font-size: 0.88rem;
+  margin-bottom: 0.75rem;
+  color: #495057;
+}
+
+.game-stem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.3rem;
+  flex-wrap: wrap;
+}
+
+.stem-text { color: #6c757d; }
+.stem-arrow { color: #adb5bd; }
+.stem-base { font-weight: 700; }
+
+.drop-zone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 60px;
+  min-height: 38px;
+  border: 2px dashed #adb5bd;
+  border-radius: 8px;
+  background: #fff;
+  font-weight: 700;
+  color: #adb5bd;
+  transition: all 0.15s;
+}
+
+.drop-zone.drag-over { border-color: var(--color-primary, #2563eb); background: #eff6ff; }
+.drop-zone.correct { border-color: #22c55e; background: #dcfce7; color: #166534; border-style: solid; }
+.drop-zone.incorrect { border-color: #ef4444; background: #fef2f2; color: #991b1b; border-style: solid; }
+
+.game-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.ending-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 50px;
+  padding: 0.45rem 0.85rem;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: grab;
+  user-select: none;
+  transition: all 0.12s;
+}
+
+.ending-chip:hover { border-color: var(--color-primary, #2563eb); background: #eff6ff; }
+.ending-chip.dragging { opacity: 0.5; }
+.ending-chip.chip-correct { border-color: #22c55e; background: #dcfce7; color: #166534; }
+.ending-chip.chip-incorrect { border-color: #ef4444; background: #fef2f2; color: #991b1b; }
+
+.game-feedback {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: #f8f9fa;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.fb-correct { color: #166534; font-weight: 700; }
+.fb-incorrect { color: #991b1b; font-weight: 700; }
+
+.game-next-btn, .game-restart-btn {
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--color-primary, #2563eb);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.game-next-btn:hover, .game-restart-btn:hover { opacity: 0.9; }
+
+.game-result {
+  text-align: center;
+  padding: 2rem;
+}
+
+.game-result h2 { margin-bottom: 0.5rem; }
+.game-result p { color: #6c757d; margin-bottom: 1.5rem; }
+
+/* ===== Word Order Game ===== */
+.word-order-assembled {
+  min-height: 50px;
+  border: 2px dashed #dee2e6;
+  border-radius: 10px;
+  padding: 0.5rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  background: #f8f9fa;
+}
+
+.word-order-assembled.wo-correct { border-color: #22c55e; background: #dcfce7; }
+.word-order-assembled.wo-incorrect { border-color: #ef4444; background: #fef2f2; }
+
+.word-order-pool { min-height: 50px; }
+
+/* ===== Speed Game ===== */
+.speed-inputs { margin-bottom: 1rem; }
+
+.speed-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.4rem;
+}
+
+.speed-row label {
+  min-width: 100px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.speed-input {
+  padding: 0.35rem 0.6rem;
+  border: 2px solid #dee2e6;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 200px;
+}
+
+.speed-input:focus { border-color: var(--color-primary, #2563eb); outline: none; }
+.speed-input.correct { border-color: #22c55e; background: #dcfce7; }
+.speed-input.incorrect { border-color: #ef4444; background: #fef2f2; }

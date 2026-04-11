@@ -882,10 +882,125 @@
           { czech: "Poslouchám rádio.", russian: "Я слушаю радио." },
           { czech: "Poslouchej mě!", russian: "Слушай меня!" }
         ]
+      },
+      {
+        verb: "moci/moct",
+        translation: "мочь",
+        description: "Неправильный глагол. Один из самых частых глаголов. Выражает возможность, способность, разрешение. Используется с инфинитивом: Mohu jít? (Могу я идти?). Имеет две формы инфинитива: moci (книжн.) и moct (разг.).",
+        aspect: "несовершенный",
+        reflexive: false,
+        aspectPair: "",
+        conjugation: {
+          present: { ja: "mohu/můžu", ty: "můžeš", on_ona_ono: "může", my: "můžeme", vy: "můžete", oni_ony_ona: "mohou/můžou" },
+          past_m: { ja: "mohl jsem", ty: "mohl jsi", on: "mohl", my: "mohli jsme", vy: "mohli jste", oni: "mohli" },
+          past_f: { ja: "mohla jsem", ty: "mohla jsi", ona: "mohla", my: "mohly jsme", vy: "mohly jste", ony: "mohly" },
+          future: { ja: "budu moci", ty: "budeš moci", on_ona_ono: "bude moci", my: "budeme moci", vy: "budete moci", oni_ony_ona: "budou moci" },
+          imperative: { ty: "—", my: "—", vy: "—" }
+        },
+        examples: [
+          { czech: "Můžeš mi pomoci?", russian: "Ты можешь мне помочь?" },
+          { czech: "Mohu si sednout?", russian: "Могу я сесть?" },
+          { czech: "Nemůžu přijít zítra.", russian: "Я не могу прийти завтра." },
+          { czech: "Mohl byste mi říct...?", russian: "Вы бы могли мне сказать...?" }
+        ]
+      },
+      {
+        verb: "pomoci/pomoct",
+        translation: "помочь",
+        description: "Совершенный вид глагола помогать. Неправильное спряжение (как moci). Несовершенный вид: pomáhat. Управление: pomoci + dativ (кому) + s + instrumentál (с чем).",
+        aspect: "совершенный",
+        reflexive: false,
+        aspectPair: "pomáhat (помогать)",
+        conjugation: {
+          present: { ja: "pomůžu", ty: "pomůžeš", on_ona_ono: "pomůže", my: "pomůžeme", vy: "pomůžete", oni_ony_ona: "pomůžou" },
+          past_m: { ja: "pomohl jsem", ty: "pomohl jsi", on: "pomohl", my: "pomohli jsme", vy: "pomohli jste", oni: "pomohli" },
+          past_f: { ja: "pomohla jsem", ty: "pomohla jsi", ona: "pomohla", my: "pomohly jsme", vy: "pomohly jste", ony: "pomohly" },
+          imperative: { ty: "pomoz", my: "pomozme", vy: "pomozte" }
+        },
+        examples: [
+          { czech: "Pomůžu ti s tím.", russian: "Я тебе с этим помогу." },
+          { czech: "Pomohl mi s úkolem.", russian: "Он мне помог с заданием." },
+          { czech: "Pomozte mi, prosím!", russian: "Помогите мне, пожалуйста!" },
+          { czech: "Pomůžete mi nést tašky?", russian: "Вы мне поможете нести сумки?" }
+        ]
       }
     ],
 
     verbNotes: [
+      {
+        id: "conjugation_classes",
+        title: "Классы спряжения чешских глаголов",
+        description: "Чешские глаголы делятся на 5 классов по окончанию в 3-м лице ед.ч. настоящего времени. Зная класс, можно проспрягать любой глагол.",
+        sections: [
+          {
+            subtitle: "1-й класс: -e (nese, bere, maže, peče, umře)",
+            explanation: "Глаголы с окончанием -e в 3-м лице. Подклассы: nést (nese), brát (bere), mazat (maže), péct (peče), umřít (umře). Это самый разнообразный класс.",
+            examples: [
+              { czech: "nést: nesu, neseš, nese, neseme, nesete, nesou", russian: "нести: несу, несёшь, несёт..." },
+              { czech: "brát: beru, bereš, bere, bereme, berete, berou", russian: "брать: беру, берёшь, берёт..." },
+              { czech: "psát: píšu, píšeš, píše, píšeme, píšete, píšou", russian: "писать: пишу, пишешь, пишет..." },
+              { czech: "číst: čtu, čteš, čte, čteme, čtete, čtou", russian: "читать: читаю, читаешь, читает..." },
+              { czech: "moci: mohu, můžeš, může, můžeme, můžete, mohou", russian: "мочь: могу, можешь, может..." },
+              { czech: "jít: jdu, jdeš, jde, jdeme, jdete, jdou", russian: "идти: иду, идёшь, идёт..." }
+            ]
+          },
+          {
+            subtitle: "2-й класс: -ne (tiskne, mine, začne)",
+            explanation: "Глаголы с окончанием -ne в 3-м лице. Часто совершенные глаголы с приставками.",
+            examples: [
+              { czech: "tisknout: tisknu, tiskneš, tiskne, tiskneme, tisknete, tisknou", russian: "печатать/жать: жму, жмёшь, жмёт..." },
+              { czech: "začít: začnu, začneš, začne, začneme, začnete, začnou", russian: "начать: начну, начнёшь, начнёт..." },
+              { czech: "zapomenout: zapomenu, zapomeneš, zapomene...", russian: "забыть: забуду, забудешь, забудет..." },
+              { czech: "vrátit se: vrátím se (но это 4-й класс!)", russian: "Внимание: не путайте -ne и -ní!" }
+            ]
+          },
+          {
+            subtitle: "3-й класс: -je (kupuje, pracuje, existuje)",
+            explanation: "Глаголы с окончанием -je в 3-м лице. Самый регулярный класс. Сюда входят глаголы на -ovat.",
+            examples: [
+              { czech: "kupovat: kupuji/kupuju, kupuješ, kupuje, kupujeme, kupujete, kupují/kupujou", russian: "покупать: покупаю, покупаешь, покупает..." },
+              { czech: "pracovat: pracuji, pracuješ, pracuje...", russian: "работать: работаю, работаешь, работает..." },
+              { czech: "studovat: studuji, studuješ, studuje...", russian: "учиться: учусь, учишься, учится..." },
+              { czech: "potřebovat: potřebuji, potřebuješ, potřebuje...", russian: "нуждаться: нуждаюсь, нуждаешься..." },
+              { czech: "Правило: -ovat → -uji/-uju, -uješ, -uje...", russian: "Все глаголы на -ovat спрягаются одинаково!" }
+            ]
+          },
+          {
+            subtitle: "4-й класс: -í (prosí, trpí, sází)",
+            explanation: "Глаголы с окончанием -í в 3-м лице. Сюда входят глаголы на -it, -ět, -et. Самый большой класс.",
+            examples: [
+              { czech: "mluvit: mluvím, mluvíš, mluví, mluvíme, mluvíte, mluví", russian: "говорить: говорю, говоришь, говорит..." },
+              { czech: "učit: učím, učíš, učí, učíme, učíte, učí", russian: "учить: учу, учишь, учит..." },
+              { czech: "rozumět: rozumím, rozumíš, rozumí...", russian: "понимать: понимаю, понимаешь, понимает..." },
+              { czech: "vidět: vidím, vidíš, vidí...", russian: "видеть: вижу, видишь, видит..." },
+              { czech: "Правило: -ím, -íš, -í, -íme, -íte, -í", russian: "Окончания одинаковы для всех глаголов этого класса!" }
+            ]
+          },
+          {
+            subtitle: "5-й класс: -á (dělá, volá, hledá)",
+            explanation: "Глаголы с окончанием -á в 3-м лице. Сюда входят глаголы на -at (кроме -ovat). Второй по размеру класс.",
+            examples: [
+              { czech: "dělat: dělám, děláš, dělá, děláme, děláte, dělají", russian: "делать: делаю, делаешь, делает..." },
+              { czech: "volat: volám, voláš, volá, voláme, voláte, volají", russian: "звонить: звоню, звонишь, звонит..." },
+              { czech: "hledat: hledám, hledáš, hledá...", russian: "искать: ищу, ищешь, ищет..." },
+              { czech: "čekat: čekám, čekáš, čeká...", russian: "ждать: жду, ждёшь, ждёт..." },
+              { czech: "Правило: -ám, -áš, -á, -áme, -áte, -ají", russian: "Окончания одинаковы для всех глаголов этого класса!" }
+            ]
+          },
+          {
+            subtitle: "Как определить класс глагола",
+            explanation: "Посмотрите на 3-е лицо ед.ч. (on/ona/ono): -e → 1-й класс, -ne → 2-й, -je → 3-й, -í → 4-й, -á → 5-й. Неправильные глаголы (být, jíst, moci, jít) нужно запоминать отдельно.",
+            examples: [
+              { czech: "on píše → 1-й класс (nese)", russian: "Окончание -e → класс 1" },
+              { czech: "on začne → 2-й класс (tiskne)", russian: "Окончание -ne → класс 2" },
+              { czech: "on kupuje → 3-й класс (kupuje)", russian: "Окончание -je → класс 3" },
+              { czech: "on mluví → 4-й класс (prosí)", russian: "Окончание -í → класс 4" },
+              { czech: "on dělá → 5-й класс (dělá)", russian: "Окончание -á → класс 5" },
+              { czech: "Совет: запомните по одному глаголу-образцу для каждого класса", russian: "1-nést, 2-tisknout, 3-kupovat, 4-mluvit, 5-dělat" }
+            ]
+          }
+        ]
+      },
       {
         id: "znat_vs_vedet",
         title: "Глагол «знать»: znát vs. vědět",
@@ -2074,6 +2189,65 @@
               { czech: "Jedu ___ (auto). → autem (I)", russian: "Чем? Instrumentál. Auto → autem." },
               { czech: "To je kniha ___ (sestra). → sestry (G)", russian: "Чья? Genitiv. Sestra → sestry." },
               { czech: "___ (doktor), pomozte mi! → Doktore (V)", russian: "Обращение! Vokativ. Doktor → doktore." }
+            ]
+          },
+          {
+            subtitle: "5 классов глаголов: мнемоника «НТКПД»",
+            explanation: "Запомните 5 классов по первым буквам глаголов-образцов: Nést-Tisknout-Kupovat-Prosit-Dělat = НТКПД = «Нести Тяжёлый Кусок Пирога Домой». Каждый класс определяется окончанием 3-го лица: -e, -ne, -je, -í, -á.",
+            examples: [
+              { czech: "1. Nést → nese (-e)", russian: "Н = Нести. Он несёт = nese. Окончание -e." },
+              { czech: "2. Tisknout → tiskne (-ne)", russian: "Т = Тисknout. Он жмёт = tiskne. Окончание -ne." },
+              { czech: "3. Kupovat → kupuje (-je)", russian: "К = Купovat. Он покупает = kupuje. Окончание -je." },
+              { czech: "4. Prosit → prosí (-í)", russian: "П = Просit. Он просит = prosí. Окончание -í." },
+              { czech: "5. Dělat → dělá (-á)", russian: "Д = Дělat. Он делает = dělá. Окончание -á." },
+              { czech: "Мнемоника: «Нести Тяжёлый Кусок Пирога Домой»", russian: "НТКПД → nést, tisknout, kupovat, prosit, dělat" }
+            ]
+          },
+          {
+            subtitle: "Окончания по классам: ритм",
+            explanation: "Запомните окончания каждого класса ритмически. Проговаривайте вслух: «-u, -eš, -e, -eme, -ete, -ou» (1-й класс) и т.д.",
+            examples: [
+              { czech: "1-й: -u, -eš, -e, -eme, -ete, -ou", russian: "nesu, neseš, nese, neseme, nesete, nesou" },
+              { czech: "2-й: -nu, -neš, -ne, -neme, -nete, -nou", russian: "tisknu, tiskneš, tiskne, tiskneme, tisknete, tisknou" },
+              { czech: "3-й: -uji, -uješ, -uje, -ujeme, -ujete, -ují", russian: "kupuji, kupuješ, kupuje, kupujeme, kupujete, kupují" },
+              { czech: "4-й: -ím, -íš, -í, -íme, -íte, -í", russian: "prosím, prosíš, prosí, prosíme, prosíte, prosí" },
+              { czech: "5-й: -ám, -áš, -á, -áme, -áte, -ají", russian: "dělám, děláš, dělá, děláme, děláte, dělají" },
+              { czech: "Совет: 4-й и 5-й самые простые — окончания одинаковые!", russian: "4-й: всё на -í. 5-й: всё на -á. Легко запомнить." }
+            ]
+          },
+          {
+            subtitle: "Как быстро определить класс нового глагола",
+            explanation: "Алгоритм: 1) Посмотрите на инфинитив. 2) -ovat → 3-й класс (всегда!). 3) -it/-ět/-et → скорее всего 4-й класс. 4) -at (не -ovat) → скорее всего 5-й класс. 5) -nout → 2-й класс. 6) Остальное → 1-й класс или неправильный.",
+            examples: [
+              { czech: "-ovat → 3-й: pracovat, studovat, telefonovat", russian: "Все глаголы на -ovat → класс 3. Без исключений!" },
+              { czech: "-it → 4-й: mluvit, učit, vařit, platit", russian: "Большинство глаголов на -it → класс 4." },
+              { czech: "-ět → 4-й: rozumět, vidět, slyšet", russian: "Глаголы на -ět → класс 4." },
+              { czech: "-at → 5-й: dělat, volat, hledat, čekat", russian: "Глаголы на -at (не -ovat!) → класс 5." },
+              { czech: "-nout → 2-й: zapomenout, začít (začne!)", russian: "Глаголы на -nout → класс 2." },
+              { czech: "Неправильные: být, jíst, moci, jít, chtít", russian: "Эти глаголы нужно запоминать отдельно." }
+            ]
+          },
+          {
+            subtitle: "Прошедшее время: простое правило",
+            explanation: "Прошедшее время одинаково для ВСЕХ классов: l-причастие + jsem/jsi/jsme/jste. Род причастия: муж. -l, жен. -la, ср. -lo, мн. -li/-ly/-la. Мнемоника: «Л-причастие + Я-есть».",
+            examples: [
+              { czech: "dělat → dělal/dělala/dělalo + jsem/jsi/...", russian: "делать → делал(а) + jsem = я делал(а)" },
+              { czech: "mluvit → mluvil/mluvila + jsem", russian: "говорить → говорил(а) + jsem" },
+              { czech: "Муж.: Šel jsem. Жен.: Šla jsem.", russian: "Род причастия зависит от пола говорящего!" },
+              { czech: "Мн.: Šli jsme (муж.). Šly jsme (жен.).", russian: "Во мн.ч. тоже различается род: -li/-ly" },
+              { czech: "3-е лицо БЕЗ jsem: On šel. Ona šla.", russian: "В 3-м лице вспомогательный глагол не нужен!" },
+              { czech: "Совет: l-причастие = инфинитив без -t + l", russian: "dělat → děla + l = dělal. Просто!" }
+            ]
+          },
+          {
+            subtitle: "Будущее время: два правила",
+            explanation: "Правило 1: Несовершенный глагол → budu + инфинитив. Правило 2: Совершенный глагол → настоящее время = будущее. Мнемоника: «Несовершенный = Буду + делать. Совершенный = Сделаю (без budu!)».",
+            examples: [
+              { czech: "Несов.: budu dělat, budu psát, budu vařit", russian: "Буду делать, буду писать, буду готовить" },
+              { czech: "Сов.: udělám, napíšu, uvařím", russian: "Сделаю, напишу, приготовлю (без budu!)" },
+              { czech: "ОШИБКА: budu udělat, budu napsat", russian: "НИКОГДА budu + совершенный глагол!" },
+              { czech: "Как отличить вид? Приставка = совершенный", russian: "psát (несов.) → napsat (сов., приставка na-)" },
+              { czech: "Совет: если можно добавить 'сейчас' → несовершенный", russian: "Сейчас пишу (píšu) → несов. Напишу (napíšu) → сов." }
             ]
           }
         ]
